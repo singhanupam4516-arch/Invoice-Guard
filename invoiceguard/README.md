@@ -124,7 +124,7 @@ frontend/src/            React screens
 
 
 
-## 7. Limits
+## 6. Limits
 
 - Reads PDFs with selectable text, not scans.
 - The data is synthetic, so real invoices will score lower.
@@ -132,7 +132,7 @@ frontend/src/            React screens
 - Run one backend process. Crash recovery and the posting lock assume it.
 - GST rules are simplified: place of supply is the buyer's state, with no cess, reverse charge or credit notes.
 
-## 8. Tests
+## 7. Tests
 
 ```bash
 cd backend
@@ -140,7 +140,7 @@ python -m pytest
 TEST_MONGODB_URI="mongodb://127.0.0.1:27017" python -m pytest    # adds the crash test, macOS or Linux
 ```
 
-## 9. Deploy
+## 8. Deploy
 
 1. Push to GitHub. `.env` is already ignored.
 2. **Render:** New, Blueprint, pick the repository. Fill in the values it asks for. Set `ACCESS_CODE`.
