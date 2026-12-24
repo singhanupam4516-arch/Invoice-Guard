@@ -90,7 +90,7 @@ The report is saved in `backend/evaluation/`.
 | `action_accuracy` | Correct pay, hold, reject or auto-post |
 | `wrongly_recommended_payment` | The most important one: bad invoices it would have paid |
 
-**Demo mode scores 100% because its rules were written for this dataset. Never put that on a resume.** Use only numbers from a real model.
+**Demo mode scores 100% because its rules were written for this dataset. Use only numbers from a real model.
 
 ## 5. Where each LangGraph idea lives
 
@@ -122,21 +122,7 @@ backend/scripts/         dataset generator, seeding, evaluation
 frontend/src/            React screens
 ```
 
-## 6. Questions an interviewer will ask
 
-**Why an agent and not a chain?** Each mismatch needs different evidence, and that is known only at runtime. A price rise needs the contract; a short delivery needs the receipts.
-
-**Where do you not use AI?** Arithmetic, GSTIN checks, matching, duplicate detection and posting. These have exact answers.
-
-**What if the model is wrong?** Python checks its recommendation. It cannot pay a duplicate or an unknown GSTIN, and "pay" without cited evidence becomes "hold". A person makes the final decision on every mismatch.
-
-**What about prompt injection?** The "Hidden instruction" sample has text telling the agent to pay. Prompts mark invoice text as untrusted, but the real protection is that tools are read-only and the agent has no way to post.
-
-**How do you avoid paying twice?** The ledger ID is the invoice ID, so repeating a step changes nothing. A unique index on vendor plus normalised invoice number blocks a second copy.
-
-**What happens if the server crashes?** At startup it finds unfinished runs and continues from the last checkpoint. `tests/test_restart.py` kills the server twice to prove it.
-
-**What is still weak?** See the next section. Knowing the limits is a good answer.
 
 ## 7. Limits
 
