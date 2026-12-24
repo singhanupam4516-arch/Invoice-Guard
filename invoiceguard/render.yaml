@@ -1,0 +1,18 @@
+# Backend on Render. The frontend goes to Vercel (see README).
+services:
+  - type: web
+    name: invoiceguard-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - { key: PYTHON_VERSION, value: 3.13.5 }
+      - { key: MONGODB_URI, sync: false }
+      - { key: LLM_PROVIDER, sync: false }
+      - { key: LLM_MODEL, sync: false }
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: ACCESS_CODE, sync: false }
+      - { key: CORS_ORIGINS, sync: false }

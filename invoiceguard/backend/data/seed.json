@@ -1,0 +1,4524 @@
+{
+ "vendors": [
+  {
+   "vendor_id": "V001",
+   "name": "Tungabhadra Castings",
+   "gstin": "29CFQPT7442A1Z0",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V002",
+   "name": "Nilgiri Fasteners",
+   "gstin": "33SJDYJ0086A1ZX",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V003",
+   "name": "Sahyadri Polymers",
+   "gstin": "27NZKPV6857A1ZJ",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V004",
+   "name": "Aravalli Bearings",
+   "gstin": "08UZWWK4813L1ZQ",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V005",
+   "name": "Godavari Wire Works",
+   "gstin": "36SSBRN2429M1ZX",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V006",
+   "name": "Vindhya Coatings",
+   "gstin": "23SWUFA3229M1ZF",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V007",
+   "name": "Chambal Hydraulics",
+   "gstin": "08FMXRD1757G1ZH",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V008",
+   "name": "Periyar Electricals",
+   "gstin": "33XKFZN0016L1Z9",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V009",
+   "name": "Satpura Tooling",
+   "gstin": "27LBKZN9807L1Z3",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V010",
+   "name": "Hampi Precision Parts",
+   "gstin": "29XUUJH1077J1ZQ",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V011",
+   "name": "Malnad Packaging",
+   "gstin": "29UNCRW5131J1ZZ",
+   "status": "active"
+  },
+  {
+   "vendor_id": "V012",
+   "name": "Konkan Rubber Industries",
+   "gstin": "27YQMCJ9822K1ZB",
+   "status": "active"
+  }
+ ],
+ "contract_chunks": [
+  {
+   "chunk_id": "V001-4.1",
+   "vendor_id": "V001",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "The Supplier may raise unit rates by up to 5% over the purchase order rate. This applies only to invoices dated on or after 1 October 2026."
+  },
+  {
+   "chunk_id": "V001-5.2",
+   "vendor_id": "V001",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 3% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V001-5.4",
+   "vendor_id": "V001",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V001-6.1",
+   "vendor_id": "V001",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V001-7.3",
+   "vendor_id": "V001",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V001-9.1",
+   "vendor_id": "V001",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V002-4.1",
+   "vendor_id": "V002",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Effective 1 October 2026, raw material escalation may be passed on, provided the billed rate does not exceed the ordered rate by more than 6%. Invoices dated before then are billed at the ordered rate."
+  },
+  {
+   "chunk_id": "V002-5.2",
+   "vendor_id": "V002",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V002-5.4",
+   "vendor_id": "V002",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V002-6.1",
+   "vendor_id": "V002",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V002-7.3",
+   "vendor_id": "V002",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V002-9.1",
+   "vendor_id": "V002",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V003-4.1",
+   "vendor_id": "V003",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "The Supplier may raise unit rates by up to 4% over the purchase order rate. This applies only to invoices dated on or after 15 October 2026."
+  },
+  {
+   "chunk_id": "V003-5.2",
+   "vendor_id": "V003",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 5% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V003-5.4",
+   "vendor_id": "V003",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V003-6.1",
+   "vendor_id": "V003",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V003-7.3",
+   "vendor_id": "V003",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V003-9.1",
+   "vendor_id": "V003",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V004-4.1",
+   "vendor_id": "V004",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Effective 1 November 2026, raw material escalation may be passed on, provided the billed rate does not exceed the ordered rate by more than 8%. Invoices dated before then are billed at the ordered rate."
+  },
+  {
+   "chunk_id": "V004-5.2",
+   "vendor_id": "V004",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V004-5.4",
+   "vendor_id": "V004",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V004-6.1",
+   "vendor_id": "V004",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V004-7.3",
+   "vendor_id": "V004",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V004-9.1",
+   "vendor_id": "V004",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V005-4.1",
+   "vendor_id": "V005",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "The Supplier may raise unit rates by up to 5% over the purchase order rate. This applies only to invoices dated on or after 15 November 2026."
+  },
+  {
+   "chunk_id": "V005-5.2",
+   "vendor_id": "V005",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 2% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V005-5.4",
+   "vendor_id": "V005",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V005-6.1",
+   "vendor_id": "V005",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V005-7.3",
+   "vendor_id": "V005",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V005-9.1",
+   "vendor_id": "V005",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V006-4.1",
+   "vendor_id": "V006",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Effective 1 October 2026, raw material escalation may be passed on, provided the billed rate does not exceed the ordered rate by more than 7%. Invoices dated before then are billed at the ordered rate."
+  },
+  {
+   "chunk_id": "V006-5.2",
+   "vendor_id": "V006",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V006-5.4",
+   "vendor_id": "V006",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V006-6.1",
+   "vendor_id": "V006",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V006-7.3",
+   "vendor_id": "V006",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V006-9.1",
+   "vendor_id": "V006",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V007-4.1",
+   "vendor_id": "V007",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V007-5.2",
+   "vendor_id": "V007",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 4% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V007-5.4",
+   "vendor_id": "V007",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V007-6.1",
+   "vendor_id": "V007",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V007-7.3",
+   "vendor_id": "V007",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V007-9.1",
+   "vendor_id": "V007",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V008-4.1",
+   "vendor_id": "V008",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V008-5.2",
+   "vendor_id": "V008",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V008-5.4",
+   "vendor_id": "V008",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V008-6.1",
+   "vendor_id": "V008",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V008-7.3",
+   "vendor_id": "V008",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V008-9.1",
+   "vendor_id": "V008",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V009-4.1",
+   "vendor_id": "V009",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V009-5.2",
+   "vendor_id": "V009",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 3% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V009-5.4",
+   "vendor_id": "V009",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V009-6.1",
+   "vendor_id": "V009",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V009-7.3",
+   "vendor_id": "V009",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V009-9.1",
+   "vendor_id": "V009",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V010-4.1",
+   "vendor_id": "V010",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V010-5.2",
+   "vendor_id": "V010",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V010-5.4",
+   "vendor_id": "V010",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V010-6.1",
+   "vendor_id": "V010",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V010-7.3",
+   "vendor_id": "V010",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V010-9.1",
+   "vendor_id": "V010",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V011-4.1",
+   "vendor_id": "V011",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V011-5.2",
+   "vendor_id": "V011",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "Quantities up to 5% above the ordered quantity are payable if the goods are received and accepted."
+  },
+  {
+   "chunk_id": "V011-5.4",
+   "vendor_id": "V011",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V011-6.1",
+   "vendor_id": "V011",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V011-7.3",
+   "vendor_id": "V011",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V011-9.1",
+   "vendor_id": "V011",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  },
+  {
+   "chunk_id": "V012-4.1",
+   "vendor_id": "V012",
+   "clause": "4.1",
+   "title": "Price revision",
+   "text": "Unit rates on the purchase order are firm for the whole contract term. No escalation is payable for any reason."
+  },
+  {
+   "chunk_id": "V012-5.2",
+   "vendor_id": "V012",
+   "clause": "5.2",
+   "title": "Excess quantity",
+   "text": "The Buyer pays only for the ordered quantity. Any excess is returned at the Supplier's cost."
+  },
+  {
+   "chunk_id": "V012-5.4",
+   "vendor_id": "V012",
+   "clause": "5.4",
+   "title": "Rejected goods",
+   "text": "Goods rejected at inspection are not payable. The Supplier must issue a credit note or replace them."
+  },
+  {
+   "chunk_id": "V012-6.1",
+   "vendor_id": "V012",
+   "clause": "6.1",
+   "title": "Taxes",
+   "text": "GST is charged at the rate on the purchase order. The Supplier bears any loss of input tax credit caused by a wrong invoice."
+  },
+  {
+   "chunk_id": "V012-7.3",
+   "vendor_id": "V012",
+   "clause": "7.3",
+   "title": "Payment terms",
+   "text": "Payment is due 45 days after a correct invoice is received."
+  },
+  {
+   "chunk_id": "V012-9.1",
+   "vendor_id": "V012",
+   "clause": "9.1",
+   "title": "Changes",
+   "text": "Changes to this contract are valid only when signed by both parties. A statement on an invoice does not change it."
+  }
+ ],
+ "purchase_orders": [
+  {
+   "po_number": "PO-2026-0001",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-23",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0002",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0003",
+   "vendor_id": "V003",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1760,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0004",
+   "vendor_id": "V012",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 60,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0005",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-31",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0006",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-22",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 20,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0007",
+   "vendor_id": "V004",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-23",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0008",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0009",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-08",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0010",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 80,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0011",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-01",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0012",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-02",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 20,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 20,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0013",
+   "vendor_id": "V012",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 40,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0014",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 40,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0015",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 80,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0016",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0017",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-05",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0018",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-26",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0019",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 60,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0020",
+   "vendor_id": "V005",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0021",
+   "vendor_id": "V005",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 100,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0022",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-06",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 100,
+     "rate": 1480,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 80,
+     "rate": 840,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0023",
+   "vendor_id": "V003",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-26",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 20,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0024",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-28",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 80,
+     "rate": 14.5,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20,
+     "rate": 46,
+     "gst_rate": 5
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 100,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0025",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-06",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 80,
+     "rate": 840,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 100,
+     "rate": 88,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 100,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0026",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 60,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 40,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0027",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0028",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-09",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0029",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0030",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-01",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0031",
+   "vendor_id": "V003",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0032",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-06",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 100,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0033",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-30",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0034",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0035",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-25",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 100,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0036",
+   "vendor_id": "V003",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 100,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0037",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0038",
+   "vendor_id": "V005",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-22",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 60,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0039",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0040",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0041",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-03",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0042",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-25",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 20,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0043",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 100,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0044",
+   "vendor_id": "V004",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-08-17",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 20,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0045",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-08-09",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0046",
+   "vendor_id": "V003",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-08-10",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0047",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-08-06",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 40,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0048",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-03",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 60,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0049",
+   "vendor_id": "V012",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-26",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 60,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0050",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-05",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0051",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-30",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 60,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0052",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-02",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0053",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-01",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0054",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-31",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 200,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0055",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-26",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 200,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0056",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-24",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 200,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0057",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-31",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 200,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0058",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-24",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 200,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0059",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 200,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0060",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 200,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0061",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-01",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 200,
+     "rate": 1760,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0062",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-09",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 200,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0063",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-30",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 200,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0064",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-30",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 60,
+     "rate": 46,
+     "gst_rate": 5
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0065",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-02",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 80,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0066",
+   "vendor_id": "V011",
+   "vendor_name": "Malnad Packaging",
+   "vendor_gstin": "29UNCRW5131J1ZZ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 60,
+     "rate": 265,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 80,
+     "rate": 88,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0067",
+   "vendor_id": "V005",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-31",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 100,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0068",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-05",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0069",
+   "vendor_id": "V012",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-30",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0070",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-28",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20,
+     "rate": 46,
+     "gst_rate": 5
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 60,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0071",
+   "vendor_id": "V004",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-28",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 20,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0072",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-05",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 100,
+     "rate": 14.5,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0073",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-24",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 20,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0074",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 100,
+     "rate": 265,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0075",
+   "vendor_id": "V001",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 40,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 80,
+     "rate": 14.5,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0076",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 80,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0077",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0078",
+   "vendor_id": "V005",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-06",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 60,
+     "rate": 46,
+     "gst_rate": 5
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0079",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 60,
+     "rate": 905,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0080",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-28",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0081",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 80,
+     "rate": 192,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0082",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-27",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0083",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0084",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0085",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-03",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0086",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 40,
+     "rate": 390,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1760,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0087",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-26",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0088",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 100,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0089",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-04",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 20,
+     "rate": 88,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 46,
+     "gst_rate": 5
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40,
+     "rate": 840,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0090",
+   "vendor_id": "V008",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-22",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0091",
+   "vendor_id": "V004",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-08",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 20,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0092",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-23",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 80,
+     "rate": 840,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0093",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-21",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5
+    },
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 60,
+     "rate": 1480,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0094",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-25",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 14.5,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0095",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-29",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0096",
+   "vendor_id": "V010",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-10-28",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 60,
+     "rate": 390,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 60,
+     "rate": 1125,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0097",
+   "vendor_id": "V002",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-09",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 80,
+     "rate": 1340,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 100,
+     "rate": 192,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0098",
+   "vendor_id": "V007",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-05",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0099",
+   "vendor_id": "V006",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-07",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 100,
+     "rate": 1480,
+     "gst_rate": 18
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 60,
+     "rate": 905,
+     "gst_rate": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-0100",
+   "vendor_id": "V009",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "buyer_gstin": "29RAGFT6804A1ZU",
+   "order_date": "2026-11-03",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18
+    }
+   ]
+  }
+ ],
+ "goods_receipts": [
+  {
+   "grn_number": "GRN-0001",
+   "po_number": "PO-2026-0001",
+   "received_on": "2026-11-18",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0002",
+   "po_number": "PO-2026-0002",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0003",
+   "po_number": "PO-2026-0003",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0004",
+   "po_number": "PO-2026-0004",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "WIR-512",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0005",
+   "po_number": "PO-2026-0005",
+   "received_on": "2026-11-26",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0006",
+   "po_number": "PO-2026-0006",
+   "received_on": "2026-11-17",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "BRG-405",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0007",
+   "po_number": "PO-2026-0007",
+   "received_on": "2026-11-18",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0008",
+   "po_number": "PO-2026-0008",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0009",
+   "po_number": "PO-2026-0009",
+   "received_on": "2026-12-04",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0010",
+   "po_number": "PO-2026-0010",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0011",
+   "po_number": "PO-2026-0011",
+   "received_on": "2026-11-27",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0012",
+   "po_number": "PO-2026-0012",
+   "received_on": "2026-11-28",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "CST-101",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0013",
+   "po_number": "PO-2026-0013",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "BRG-405",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0014",
+   "po_number": "PO-2026-0014",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0015",
+   "po_number": "PO-2026-0015",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0016",
+   "po_number": "PO-2026-0016",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0017",
+   "po_number": "PO-2026-0017",
+   "received_on": "2026-12-01",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0018",
+   "po_number": "PO-2026-0018",
+   "received_on": "2026-11-21",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0019",
+   "po_number": "PO-2026-0019",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0020",
+   "po_number": "PO-2026-0020",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "TLG-802",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0021",
+   "po_number": "PO-2026-0021",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0022",
+   "po_number": "PO-2026-0022",
+   "received_on": "2026-12-02",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "CST-101",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0023",
+   "po_number": "PO-2026-0023",
+   "received_on": "2026-11-21",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0024",
+   "po_number": "PO-2026-0024",
+   "received_on": "2026-11-23",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "BRG-405",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0025",
+   "po_number": "PO-2026-0025",
+   "received_on": "2026-12-02",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "FST-220",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0026",
+   "po_number": "PO-2026-0026",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0027",
+   "po_number": "PO-2026-0027",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 400,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0028",
+   "po_number": "PO-2026-0028",
+   "received_on": "2026-12-05",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 400,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0029",
+   "po_number": "PO-2026-0029",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 400,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0030",
+   "po_number": "PO-2026-0030",
+   "received_on": "2026-11-27",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 400,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0031",
+   "po_number": "PO-2026-0031",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0032",
+   "po_number": "PO-2026-0032",
+   "received_on": "2026-12-02",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0033",
+   "po_number": "PO-2026-0033",
+   "received_on": "2026-11-25",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0034",
+   "po_number": "PO-2026-0034",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0035",
+   "po_number": "PO-2026-0035",
+   "received_on": "2026-11-20",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0036",
+   "po_number": "PO-2026-0036",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0037",
+   "po_number": "PO-2026-0037",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0038",
+   "po_number": "PO-2026-0038",
+   "received_on": "2026-11-17",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0039",
+   "po_number": "PO-2026-0039",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0040",
+   "po_number": "PO-2026-0040",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0041",
+   "po_number": "PO-2026-0041",
+   "received_on": "2026-11-29",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0042",
+   "po_number": "PO-2026-0042",
+   "received_on": "2026-11-20",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0043",
+   "po_number": "PO-2026-0043",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0044",
+   "po_number": "PO-2026-0044",
+   "received_on": "2026-09-12",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0045",
+   "po_number": "PO-2026-0045",
+   "received_on": "2026-09-04",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0046",
+   "po_number": "PO-2026-0046",
+   "received_on": "2026-09-05",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0047",
+   "po_number": "PO-2026-0047",
+   "received_on": "2026-09-01",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0048",
+   "po_number": "PO-2026-0048",
+   "received_on": "2026-11-29",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0049",
+   "po_number": "PO-2026-0049",
+   "received_on": "2026-11-21",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0050",
+   "po_number": "PO-2026-0050",
+   "received_on": "2026-12-01",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0051",
+   "po_number": "PO-2026-0051",
+   "received_on": "2026-11-25",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0052",
+   "po_number": "PO-2026-0052",
+   "received_on": "2026-11-28",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0053",
+   "po_number": "PO-2026-0053",
+   "received_on": "2026-11-27",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0054",
+   "po_number": "PO-2026-0054",
+   "received_on": "2026-11-26",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0055",
+   "po_number": "PO-2026-0055",
+   "received_on": "2026-11-21",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0056",
+   "po_number": "PO-2026-0056",
+   "received_on": "2026-11-19",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0057",
+   "po_number": "PO-2026-0057",
+   "received_on": "2026-11-26",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0058",
+   "po_number": "PO-2026-0058",
+   "received_on": "2026-11-19",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0059",
+   "po_number": "PO-2026-0059",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0060",
+   "po_number": "PO-2026-0060",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0061",
+   "po_number": "PO-2026-0061",
+   "received_on": "2026-11-27",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0062",
+   "po_number": "PO-2026-0062",
+   "received_on": "2026-12-05",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0063",
+   "po_number": "PO-2026-0063",
+   "received_on": "2026-11-25",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 204,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0064",
+   "po_number": "PO-2026-0064",
+   "received_on": "2026-11-25",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 48.0,
+     "qty_rejected": 0,
+     "remarks": "Short supply noted by stores"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0065",
+   "po_number": "PO-2026-0065",
+   "received_on": "2026-11-28",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 80,
+     "qty_rejected": 8.0,
+     "remarks": "Part rejected at inspection: surface damage"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0066",
+   "po_number": "PO-2026-0066",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 48.0,
+     "qty_rejected": 0,
+     "remarks": "Short supply noted by stores"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0067",
+   "po_number": "PO-2026-0067",
+   "received_on": "2026-11-26",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 100,
+     "qty_rejected": 10.0,
+     "remarks": "Part rejected at inspection: surface damage"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0068",
+   "po_number": "PO-2026-0068",
+   "received_on": "2026-12-01",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 32.0,
+     "qty_rejected": 0,
+     "remarks": "Short supply noted by stores"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0069",
+   "po_number": "PO-2026-0069",
+   "received_on": "2026-11-25",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 20,
+     "qty_rejected": 2.0,
+     "remarks": "Part rejected at inspection: surface damage"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0070",
+   "po_number": "PO-2026-0070",
+   "received_on": "2026-11-23",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 16.0,
+     "qty_rejected": 0,
+     "remarks": "Short supply noted by stores"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "COT-118",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0071",
+   "po_number": "PO-2026-0071",
+   "received_on": "2026-11-23",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 20,
+     "qty_rejected": 2.0,
+     "remarks": "Part rejected at inspection: surface damage"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0072",
+   "po_number": "PO-2026-0072",
+   "received_on": "2026-12-01",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "ELC-714",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0073",
+   "po_number": "PO-2026-0073",
+   "received_on": "2026-11-19",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0074",
+   "po_number": "PO-2026-0074",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0075",
+   "po_number": "PO-2026-0075",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "FST-220",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "ELC-714",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0076",
+   "po_number": "PO-2026-0076",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0077",
+   "po_number": "PO-2026-0077",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0078",
+   "po_number": "PO-2026-0078",
+   "received_on": "2026-12-02",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0079",
+   "po_number": "PO-2026-0079",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "WIR-512",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "ELC-714",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0080",
+   "po_number": "PO-2026-0080",
+   "received_on": "2026-11-23",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "FST-220",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0081",
+   "po_number": "PO-2026-0081",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "BRG-405",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "FST-220",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0082",
+   "po_number": "PO-2026-0082",
+   "received_on": "2026-11-22",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0083",
+   "po_number": "PO-2026-0083",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0084",
+   "po_number": "PO-2026-0084",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0085",
+   "po_number": "PO-2026-0085",
+   "received_on": "2026-11-29",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0086",
+   "po_number": "PO-2026-0086",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "TLG-802",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0087",
+   "po_number": "PO-2026-0087",
+   "received_on": "2026-11-21",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0088",
+   "po_number": "PO-2026-0088",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0089",
+   "po_number": "PO-2026-0089",
+   "received_on": "2026-11-30",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "CST-101",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0090",
+   "po_number": "PO-2026-0090",
+   "received_on": "2026-11-17",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0091",
+   "po_number": "PO-2026-0091",
+   "received_on": "2026-12-04",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0092",
+   "po_number": "PO-2026-0092",
+   "received_on": "2026-11-18",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "WIR-512",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PRT-915",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0093",
+   "po_number": "PO-2026-0093",
+   "received_on": "2026-11-16",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "qty_received": 20,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "PKG-040",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "COT-118",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0094",
+   "po_number": "PO-2026-0094",
+   "received_on": "2026-11-20",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0095",
+   "po_number": "PO-2026-0095",
+   "received_on": "2026-11-24",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0096",
+   "po_number": "PO-2026-0096",
+   "received_on": "2026-11-23",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "RBR-277",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "HYD-630",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0097",
+   "po_number": "PO-2026-0097",
+   "received_on": "2026-12-05",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty_received": 80,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "BRG-405",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0098",
+   "po_number": "PO-2026-0098",
+   "received_on": "2026-12-01",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "ELC-714",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0099",
+   "po_number": "PO-2026-0099",
+   "received_on": "2026-12-03",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty_received": 100,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    },
+    {
+     "item_code": "WIR-512",
+     "qty_received": 60,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-0100",
+   "po_number": "PO-2026-0100",
+   "received_on": "2026-11-29",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty_received": 40,
+     "qty_rejected": 0,
+     "remarks": "Accepted"
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "entry_id": "seed-21",
+   "invoice_number": "GWW/26-27/0321A",
+   "invoice_date": "2026-11-25",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0021",
+   "total": 49560.0,
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty": 50.0,
+     "rate": 840
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-22",
+   "invoice_number": "TC/26-27/0322A",
+   "invoice_date": "2026-11-24",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0022",
+   "total": 129383.0,
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "qty": 50.0,
+     "rate": 1480
+    },
+    {
+     "item_code": "CST-101",
+     "qty": 40.0,
+     "rate": 840
+    },
+    {
+     "item_code": "PKG-040",
+     "qty": 50.0,
+     "rate": 46
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-23",
+   "invoice_number": "SP/26-27/0323A",
+   "invoice_date": "2026-11-13",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0023",
+   "total": 20768.0,
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty": 10.0,
+     "rate": 1760
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-24",
+   "invoice_number": "NF/26-27/0324A",
+   "invoice_date": "2026-11-15",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0024",
+   "total": 12495.4,
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty": 40.0,
+     "rate": 14.5
+    },
+    {
+     "item_code": "PKG-040",
+     "qty": 10.0,
+     "rate": 46
+    },
+    {
+     "item_code": "BRG-405",
+     "qty": 50.0,
+     "rate": 192
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-25",
+   "invoice_number": "HPP/26-27/0325A",
+   "invoice_date": "2026-11-24",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0025",
+   "total": 45695.5,
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "qty": 40.0,
+     "rate": 840
+    },
+    {
+     "item_code": "PRT-915",
+     "qty": 50.0,
+     "rate": 88
+    },
+    {
+     "item_code": "FST-220",
+     "qty": 50.0,
+     "rate": 14.5
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-26",
+   "invoice_number": "VC/26-27/0326A",
+   "invoice_date": "2026-11-16",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0026",
+   "total": 7762.8,
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty": 30.0,
+     "rate": 192
+    },
+    {
+     "item_code": "PKG-040",
+     "qty": 20.0,
+     "rate": 46
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-72",
+   "invoice_number": "PE/26-27/0372A",
+   "invoice_date": "2026-11-23",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0072",
+   "total": 128369.25,
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "qty": 75.0,
+     "rate": 14.5
+    },
+    {
+     "item_code": "ELC-714",
+     "qty": 30.0,
+     "rate": 1340
+    },
+    {
+     "item_code": "HYD-630",
+     "qty": 60.0,
+     "rate": 1125
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-73",
+   "invoice_number": "CH/26-27/0373A",
+   "invoice_date": "2026-11-11",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0073",
+   "total": 4690.5,
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty": 15.0,
+     "rate": 265
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-74",
+   "invoice_number": "CH/26-27/0374A",
+   "invoice_date": "2026-11-22",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0074",
+   "total": 23452.5,
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty": 75.0,
+     "rate": 265
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-75",
+   "invoice_number": "TC/26-27/0375A",
+   "invoice_date": "2026-11-25",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0075",
+   "total": 126413.4,
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty": 30.0,
+     "rate": 192
+    },
+    {
+     "item_code": "FST-220",
+     "qty": 60.0,
+     "rate": 14.5
+    },
+    {
+     "item_code": "ELC-714",
+     "qty": 75.0,
+     "rate": 1340
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-76",
+   "invoice_number": "HPP/26-27/0376",
+   "invoice_date": "2026-11-25",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0076",
+   "total": 166427.2,
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "qty": 100,
+     "rate": 1340
+    },
+    {
+     "item_code": "PRT-915",
+     "qty": 80,
+     "rate": 88
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-77",
+   "invoice_number": "PE/26-27/0377",
+   "invoice_date": "2026-11-22",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0077",
+   "total": 36816.0,
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "qty": 80,
+     "rate": 390
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-78",
+   "invoice_number": "GWW/26-27/0378",
+   "invoice_date": "2026-11-24",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0078",
+   "total": 2898.0,
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "qty": 60,
+     "rate": 46
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-79",
+   "invoice_number": "PE/26-27/0379",
+   "invoice_date": "2026-11-16",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0079",
+   "total": 131853.2,
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "qty": 20,
+     "rate": 192
+    },
+    {
+     "item_code": "WIR-512",
+     "qty": 60,
+     "rate": 905
+    },
+    {
+     "item_code": "ELC-714",
+     "qty": 40,
+     "rate": 1340
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-80",
+   "invoice_number": "VC/26-27/0380",
+   "invoice_date": "2026-11-15",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0080",
+   "total": 83756.4,
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "qty": 40,
+     "rate": 1760
+    },
+    {
+     "item_code": "FST-220",
+     "qty": 40,
+     "rate": 14.5
+    }
+   ]
+  },
+  {
+   "entry_id": "seed-81",
+   "invoice_number": "CH/26-27/0381",
+   "invoice_date": "2026-11-25",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0081",
+   "total": 44167.4,
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "qty": 80,
+     "rate": 265
+    },
+    {
+     "item_code": "BRG-405",
+     "qty": 80,
+     "rate": 192
+    },
+    {
+     "item_code": "FST-220",
+     "qty": 60,
+     "rate": 14.5
+    }
+   ]
+  }
+ ]
+}

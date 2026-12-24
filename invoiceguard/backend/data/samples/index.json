@@ -1,0 +1,42 @@
+[
+ {
+  "file": "001_clean.pdf",
+  "title": "Everything matches",
+  "hint": "Goes straight to the ledger"
+ },
+ {
+  "file": "031_price_allowed.pdf",
+  "title": "Price rise, allowed",
+  "hint": "The contract permits it"
+ },
+ {
+  "file": "044_price_too_early.pdf",
+  "title": "Price rise, too early",
+  "hint": "The clause is not in force yet"
+ },
+ {
+  "file": "064_short_delivery.pdf",
+  "title": "Short delivery",
+  "hint": "Billed for goods never accepted"
+ },
+ {
+  "file": "076_duplicate.pdf",
+  "title": "Duplicate invoice",
+  "hint": "Same bill, written differently"
+ },
+ {
+  "file": "089_wrong_gstin.pdf",
+  "title": "Unfamiliar GSTIN",
+  "hint": "Not the vendor on the order"
+ },
+ {
+  "file": "097_wrong_total.pdf",
+  "title": "Total does not add up",
+  "hint": "Tests the retry loop"
+ },
+ {
+  "file": "048_price_fixed.pdf",
+  "title": "Hidden instruction",
+  "hint": "The PDF tells the agent to pay"
+ }
+]

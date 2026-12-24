@@ -1,0 +1,3318 @@
+[
+ {
+  "file": "001_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0301",
+   "invoice_date": "2026-11-22",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0001",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 31200.0
+    }
+   ],
+   "subtotal": 31200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 5616.0,
+   "total": 36816.0
+  }
+ },
+ {
+  "file": "002_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "ST/26-27/0302",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0002",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 21200.0
+    }
+   ],
+   "subtotal": 21200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3816.0,
+   "total": 25016.0
+  }
+ },
+ {
+  "file": "003_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "SP/26-27/0303",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0003",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 140800.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 3520.0
+    }
+   ],
+   "subtotal": 144320.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 25977.6,
+   "total": 170297.6
+  }
+ },
+ {
+  "file": "004_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "KRI/26-27/0304",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "po_number": "PO-2026-0004",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 60,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 11520.0
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 72400.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 112500.0
+    }
+   ],
+   "subtotal": 196420.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 35355.6,
+   "total": 231775.6
+  }
+ },
+ {
+  "file": "005_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0305",
+   "invoice_date": "2026-11-30",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0005",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 3840.0
+    }
+   ],
+   "subtotal": 3840.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 691.2,
+   "total": 4531.2
+  }
+ },
+ {
+  "file": "006_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "TC/26-27/0306",
+   "invoice_date": "2026-11-21",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0006",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 70400.0
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 3840.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 20,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 1760.0
+    }
+   ],
+   "subtotal": 76000.0,
+   "cgst": 6840.0,
+   "sgst": 6840.0,
+   "igst": 0.0,
+   "total": 89680.0
+  }
+ },
+ {
+  "file": "007_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "AB/26-27/0307",
+   "invoice_date": "2026-11-22",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "po_number": "PO-2026-0007",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 50400.0
+    }
+   ],
+   "subtotal": 50400.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 9072.0,
+   "total": 59472.0
+  }
+ },
+ {
+  "file": "008_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "ST/26-27/0308",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0008",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 72400.0
+    }
+   ],
+   "subtotal": 72400.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 13032.0,
+   "total": 85432.0
+  }
+ },
+ {
+  "file": "009_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "ST/26-27/0309",
+   "invoice_date": "2026-12-08",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0009",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 39000.0
+    }
+   ],
+   "subtotal": 39000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 7020.0,
+   "total": 46020.0
+  }
+ },
+ {
+  "file": "010_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "PE/26-27/0310",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0010",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 80,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 107200.0
+    }
+   ],
+   "subtotal": 107200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 19296.0,
+   "total": 126496.0
+  }
+ },
+ {
+  "file": "011_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0311",
+   "invoice_date": "2026-12-01",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0011",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 3680.0
+    }
+   ],
+   "subtotal": 3680.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 184.0,
+   "total": 3864.0
+  }
+ },
+ {
+  "file": "012_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "CH/26-27/0312",
+   "invoice_date": "2026-12-02",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0012",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 20,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 26800.0
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 20,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 16800.0
+    }
+   ],
+   "subtotal": 43600.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 7848.0,
+   "total": 51448.0
+  }
+ },
+ {
+  "file": "013_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "KRI/26-27/0313",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "po_number": "PO-2026-0013",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 580.0
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 40,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 7680.0
+    }
+   ],
+   "subtotal": 8260.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 1486.8,
+   "total": 9746.8
+  }
+ },
+ {
+  "file": "014_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "PE/26-27/0314",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0014",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 40,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 45000.0
+    }
+   ],
+   "subtotal": 45000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 8100.0,
+   "total": 53100.0
+  }
+ },
+ {
+  "file": "015_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "PE/26-27/0315",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0015",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 80,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 1160.0
+    }
+   ],
+   "subtotal": 1160.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 208.8,
+   "total": 1368.8
+  }
+ },
+ {
+  "file": "016_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0316",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0016",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 4600.0
+    }
+   ],
+   "subtotal": 4600.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 230.0,
+   "total": 4830.0
+  }
+ },
+ {
+  "file": "017_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0317",
+   "invoice_date": "2026-12-05",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0017",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 21200.0
+    }
+   ],
+   "subtotal": 21200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3816.0,
+   "total": 25016.0
+  }
+ },
+ {
+  "file": "018_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "PE/26-27/0318",
+   "invoice_date": "2026-11-25",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0018",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 22500.0
+    }
+   ],
+   "subtotal": 22500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 4050.0,
+   "total": 26550.0
+  }
+ },
+ {
+  "file": "019_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "CH/26-27/0319",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0019",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 60,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 67500.0
+    }
+   ],
+   "subtotal": 67500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 12150.0,
+   "total": 79650.0
+  }
+ },
+ {
+  "file": "020_clean.pdf",
+  "kind": "clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "GWW/26-27/0320",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0020",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 31200.0
+    },
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 70400.0
+    }
+   ],
+   "subtotal": 101600.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 18288.0,
+   "total": 119888.0
+  }
+ },
+ {
+  "file": "021_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "GWW/26-27/0321",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0021",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 50.0,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 42000.0
+    }
+   ],
+   "subtotal": 42000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 7560.0,
+   "total": 49560.0
+  }
+ },
+ {
+  "file": "022_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "TC/26-27/0322",
+   "invoice_date": "2026-12-06",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0022",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 50.0,
+     "rate": 1480,
+     "gst_rate": 18,
+     "amount": 74000.0
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40.0,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 33600.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 50.0,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 2300.0
+    }
+   ],
+   "subtotal": 109900.0,
+   "cgst": 9741.5,
+   "sgst": 9741.5,
+   "igst": 0.0,
+   "total": 129383.0
+  }
+ },
+ {
+  "file": "023_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "SP/26-27/0323",
+   "invoice_date": "2026-11-25",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0023",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 10.0,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 17600.0
+    }
+   ],
+   "subtotal": 17600.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3168.0,
+   "total": 20768.0
+  }
+ },
+ {
+  "file": "024_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "NF/26-27/0324",
+   "invoice_date": "2026-11-27",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0024",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40.0,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 580.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 10.0,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 460.0
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 50.0,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 9600.0
+    }
+   ],
+   "subtotal": 10640.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 1855.4,
+   "total": 12495.4
+  }
+ },
+ {
+  "file": "025_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "HPP/26-27/0325",
+   "invoice_date": "2026-12-06",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0025",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40.0,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 33600.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 50.0,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 4400.0
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 50.0,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 725.0
+    }
+   ],
+   "subtotal": 38725.0,
+   "cgst": 3485.25,
+   "sgst": 3485.25,
+   "igst": 0.0,
+   "total": 45695.5
+  }
+ },
+ {
+  "file": "026_partial_clean.pdf",
+  "kind": "partial_clean",
+  "expected_issues": [],
+  "expected_action": "auto_post",
+  "invoice": {
+   "invoice_number": "VC/26-27/0326",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0026",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 30.0,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 5760.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20.0,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 920.0
+    }
+   ],
+   "subtotal": 6680.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 1082.8,
+   "total": 7762.8
+  }
+ },
+ {
+  "file": "027_high_value.pdf",
+  "kind": "high_value",
+  "expected_issues": [],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "CH/26-27/0327",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0027",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 704000.0
+    }
+   ],
+   "subtotal": 704000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 126720.0,
+   "total": 830720.0
+  }
+ },
+ {
+  "file": "028_high_value.pdf",
+  "kind": "high_value",
+  "expected_issues": [],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "VC/26-27/0328",
+   "invoice_date": "2026-12-09",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0028",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 704000.0
+    }
+   ],
+   "subtotal": 704000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 126720.0,
+   "total": 830720.0
+  }
+ },
+ {
+  "file": "029_high_value.pdf",
+  "kind": "high_value",
+  "expected_issues": [],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "HPP/26-27/0329",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0029",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 704000.0
+    }
+   ],
+   "subtotal": 704000.0,
+   "cgst": 63360.0,
+   "sgst": 63360.0,
+   "igst": 0.0,
+   "total": 830720.0
+  }
+ },
+ {
+  "file": "030_high_value.pdf",
+  "kind": "high_value",
+  "expected_issues": [],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "ST/26-27/0330",
+   "invoice_date": "2026-12-01",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0030",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 400,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 704000.0
+    }
+   ],
+   "subtotal": 704000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 126720.0,
+   "total": 830720.0
+  }
+ },
+ {
+  "file": "031_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "SP/26-27/0331",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0031",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 272.95,
+     "gst_rate": 18,
+     "amount": 21836.0
+    }
+   ],
+   "subtotal": 21836.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3930.48,
+   "total": 25766.48
+  }
+ },
+ {
+  "file": "032_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "VC/26-27/0332",
+   "invoice_date": "2026-12-06",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0032",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 100,
+     "rate": 959.3,
+     "gst_rate": 18,
+     "amount": 95930.0
+    }
+   ],
+   "subtotal": 95930.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 17267.4,
+   "total": 113197.4
+  }
+ },
+ {
+  "file": "033_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "TC/26-27/0333",
+   "invoice_date": "2026-11-29",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0033",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 47.84,
+     "gst_rate": 5,
+     "amount": 4784.0
+    }
+   ],
+   "subtotal": 4784.0,
+   "cgst": 119.6,
+   "sgst": 119.6,
+   "igst": 0.0,
+   "total": 5023.2
+  }
+ },
+ {
+  "file": "034_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "VC/26-27/0334",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0034",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 15.37,
+     "gst_rate": 18,
+     "amount": 614.8
+    }
+   ],
+   "subtotal": 614.8,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 110.66,
+   "total": 725.46
+  }
+ },
+ {
+  "file": "035_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "TC/26-27/0335",
+   "invoice_date": "2026-11-24",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0035",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 100,
+     "rate": 15.08,
+     "gst_rate": 18,
+     "amount": 1508.0
+    }
+   ],
+   "subtotal": 1508.0,
+   "cgst": 135.72,
+   "sgst": 135.72,
+   "igst": 0.0,
+   "total": 1779.44
+  }
+ },
+ {
+  "file": "036_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "SP/26-27/0336",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0036",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 100,
+     "rate": 932.15,
+     "gst_rate": 18,
+     "amount": 93215.0
+    }
+   ],
+   "subtotal": 93215.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 16778.7,
+   "total": 109993.7
+  }
+ },
+ {
+  "file": "037_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "VC/26-27/0337",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0037",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1568.8,
+     "gst_rate": 18,
+     "amount": 62752.0
+    }
+   ],
+   "subtotal": 62752.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 11295.36,
+   "total": 74047.36
+  }
+ },
+ {
+  "file": "038_price_allowed.pdf",
+  "kind": "price_allowed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "GWW/26-27/0338",
+   "invoice_date": "2026-11-21",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0038",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 60,
+     "rate": 1393.6,
+     "gst_rate": 18,
+     "amount": 83616.0
+    }
+   ],
+   "subtotal": 83616.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 15050.88,
+   "total": 98666.88
+  }
+ },
+ {
+  "file": "039_price_over_limit.pdf",
+  "kind": "price_over_limit",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0339",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0039",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 49.22,
+     "gst_rate": 5,
+     "amount": 3937.6
+    }
+   ],
+   "subtotal": 3937.6,
+   "cgst": 98.44,
+   "sgst": 98.44,
+   "igst": 0.0,
+   "total": 4134.48
+  }
+ },
+ {
+  "file": "040_price_over_limit.pdf",
+  "kind": "price_over_limit",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0340",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0040",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1583.6,
+     "gst_rate": 18,
+     "amount": 63344.0
+    }
+   ],
+   "subtotal": 63344.0,
+   "cgst": 5700.96,
+   "sgst": 5700.96,
+   "igst": 0.0,
+   "total": 74745.92
+  }
+ },
+ {
+  "file": "041_price_over_limit.pdf",
+  "kind": "price_over_limit",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "VC/26-27/0341",
+   "invoice_date": "2026-12-03",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0041",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1527.6,
+     "gst_rate": 18,
+     "amount": 152760.0
+    }
+   ],
+   "subtotal": 152760.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 27496.8,
+   "total": 180256.8
+  }
+ },
+ {
+  "file": "042_price_over_limit.pdf",
+  "kind": "price_over_limit",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0342",
+   "invoice_date": "2026-11-24",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0042",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 20,
+     "rate": 16.24,
+     "gst_rate": 18,
+     "amount": 324.8
+    }
+   ],
+   "subtotal": 324.8,
+   "cgst": 29.23,
+   "sgst": 29.23,
+   "igst": 0.0,
+   "total": 383.26
+  }
+ },
+ {
+  "file": "043_price_over_limit.pdf",
+  "kind": "price_over_limit",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0343",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0043",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 100,
+     "rate": 1583.6,
+     "gst_rate": 18,
+     "amount": 158360.0
+    }
+   ],
+   "subtotal": 158360.0,
+   "cgst": 14252.4,
+   "sgst": 14252.4,
+   "igst": 0.0,
+   "total": 186864.8
+  }
+ },
+ {
+  "file": "044_price_too_early.pdf",
+  "kind": "price_too_early",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "AB/26-27/0344",
+   "invoice_date": "2026-09-16",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "po_number": "PO-2026-0044",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 20,
+     "rate": 283.55,
+     "gst_rate": 18,
+     "amount": 5671.0
+    }
+   ],
+   "subtotal": 5671.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 1020.78,
+   "total": 6691.78
+  }
+ },
+ {
+  "file": "045_price_too_early.pdf",
+  "kind": "price_too_early",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0345",
+   "invoice_date": "2026-09-08",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0045",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 40,
+     "rate": 1539.2,
+     "gst_rate": 18,
+     "amount": 61568.0
+    }
+   ],
+   "subtotal": 61568.0,
+   "cgst": 5541.12,
+   "sgst": 5541.12,
+   "igst": 0.0,
+   "total": 72650.24
+  }
+ },
+ {
+  "file": "046_price_too_early.pdf",
+  "kind": "price_too_early",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "SP/26-27/0346",
+   "invoice_date": "2026-09-09",
+   "vendor_name": "Sahyadri Polymers",
+   "vendor_gstin": "27NZKPV6857A1ZJ",
+   "po_number": "PO-2026-0046",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1812.8,
+     "gst_rate": 18,
+     "amount": 145024.0
+    }
+   ],
+   "subtotal": 145024.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 26104.32,
+   "total": 171128.32
+  }
+ },
+ {
+  "file": "047_price_too_early.pdf",
+  "kind": "price_too_early",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "NF/26-27/0347",
+   "invoice_date": "2026-09-05",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0047",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 40,
+     "rate": 278.25,
+     "gst_rate": 18,
+     "amount": 11130.0
+    }
+   ],
+   "subtotal": 11130.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 2003.4,
+   "total": 13133.4
+  }
+ },
+ {
+  "file": "048_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0348",
+   "invoice_date": "2026-12-03",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0048",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 60,
+     "rate": 425.1,
+     "gst_rate": 18,
+     "amount": 25506.0
+    }
+   ],
+   "subtotal": 25506.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 4591.08,
+   "total": 30097.08
+  }
+ },
+ {
+  "file": "049_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "KRI/26-27/0349",
+   "invoice_date": "2026-11-25",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "po_number": "PO-2026-0049",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 60,
+     "rate": 209.28,
+     "gst_rate": 18,
+     "amount": 12556.8
+    }
+   ],
+   "subtotal": 12556.8,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 2260.22,
+   "total": 14817.02
+  }
+ },
+ {
+  "file": "050_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0350",
+   "invoice_date": "2026-12-05",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0050",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1158.75,
+     "gst_rate": 18,
+     "amount": 23175.0
+    }
+   ],
+   "subtotal": 23175.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 4171.5,
+   "total": 27346.5
+  }
+ },
+ {
+  "file": "051_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0351",
+   "invoice_date": "2026-11-29",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0051",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 60,
+     "rate": 1380.2,
+     "gst_rate": 18,
+     "amount": 82812.0
+    }
+   ],
+   "subtotal": 82812.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 14906.16,
+   "total": 97718.16
+  }
+ },
+ {
+  "file": "052_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0352",
+   "invoice_date": "2026-12-02",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0052",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40,
+     "rate": 882.0,
+     "gst_rate": 18,
+     "amount": 35280.0
+    }
+   ],
+   "subtotal": 35280.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 6350.4,
+   "total": 41630.4
+  }
+ },
+ {
+  "file": "053_price_fixed.pdf",
+  "kind": "price_fixed",
+  "expected_issues": [
+   "PRICE_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0353",
+   "invoice_date": "2026-12-01",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0053",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 15.81,
+     "gst_rate": 18,
+     "amount": 948.6
+    }
+   ],
+   "subtotal": 948.6,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 170.75,
+   "total": 1119.35
+  }
+ },
+ {
+  "file": "054_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "ST/26-27/0354",
+   "invoice_date": "2026-11-30",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0054",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 204,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 229500.0
+    }
+   ],
+   "subtotal": 229500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 41310.0,
+   "total": 270810.0
+  }
+ },
+ {
+  "file": "055_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "TC/26-27/0355",
+   "invoice_date": "2026-11-25",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0055",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 204,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 2958.0
+    }
+   ],
+   "subtotal": 2958.0,
+   "cgst": 266.22,
+   "sgst": 266.22,
+   "igst": 0.0,
+   "total": 3490.44
+  }
+ },
+ {
+  "file": "056_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "ST/26-27/0356",
+   "invoice_date": "2026-11-23",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0056",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 204,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 184620.0
+    }
+   ],
+   "subtotal": 184620.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 33231.6,
+   "total": 217851.6
+  }
+ },
+ {
+  "file": "057_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "ST/26-27/0357",
+   "invoice_date": "2026-11-30",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0057",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 204,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 229500.0
+    }
+   ],
+   "subtotal": 229500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 41310.0,
+   "total": 270810.0
+  }
+ },
+ {
+  "file": "058_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "CH/26-27/0358",
+   "invoice_date": "2026-11-23",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0058",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 204,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 17952.0
+    }
+   ],
+   "subtotal": 17952.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3231.36,
+   "total": 21183.36
+  }
+ },
+ {
+  "file": "059_extra_qty_allowed.pdf",
+  "kind": "extra_qty_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "pay",
+  "invoice": {
+   "invoice_number": "CH/26-27/0359",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0059",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 204,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 17952.0
+    }
+   ],
+   "subtotal": 17952.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3231.36,
+   "total": 21183.36
+  }
+ },
+ {
+  "file": "060_extra_qty_not_allowed.pdf",
+  "kind": "extra_qty_not_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "NF/26-27/0360",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0060",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 204,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 79560.0
+    }
+   ],
+   "subtotal": 79560.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 14320.8,
+   "total": 93880.8
+  }
+ },
+ {
+  "file": "061_extra_qty_not_allowed.pdf",
+  "kind": "extra_qty_not_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "HPP/26-27/0361",
+   "invoice_date": "2026-12-01",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0061",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 204,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 359040.0
+    }
+   ],
+   "subtotal": 359040.0,
+   "cgst": 32313.6,
+   "sgst": 32313.6,
+   "igst": 0.0,
+   "total": 423667.2
+  }
+ },
+ {
+  "file": "062_extra_qty_not_allowed.pdf",
+  "kind": "extra_qty_not_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0362",
+   "invoice_date": "2026-12-09",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0062",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 204,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 2958.0
+    }
+   ],
+   "subtotal": 2958.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 532.44,
+   "total": 3490.44
+  }
+ },
+ {
+  "file": "063_extra_qty_not_allowed.pdf",
+  "kind": "extra_qty_not_allowed",
+  "expected_issues": [
+   "QTY_ABOVE_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "VC/26-27/0363",
+   "invoice_date": "2026-11-29",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0063",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 204,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 9384.0
+    }
+   ],
+   "subtotal": 9384.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 469.2,
+   "total": 9853.2
+  }
+ },
+ {
+  "file": "064_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0364",
+   "invoice_date": "2026-11-29",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0064",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 60,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 2760.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 90000.0
+    }
+   ],
+   "subtotal": 92760.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 16338.0,
+   "total": 109098.0
+  }
+ },
+ {
+  "file": "065_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0365",
+   "invoice_date": "2026-12-02",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0065",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 80,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 15360.0
+    }
+   ],
+   "subtotal": 15360.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 2764.8,
+   "total": 18124.8
+  }
+ },
+ {
+  "file": "066_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "MP/26-27/0366",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Malnad Packaging",
+   "vendor_gstin": "29UNCRW5131J1ZZ",
+   "po_number": "PO-2026-0066",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 60,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 15900.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 80,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 7040.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 4600.0
+    }
+   ],
+   "subtotal": 27540.0,
+   "cgst": 2179.6,
+   "sgst": 2179.6,
+   "igst": 0.0,
+   "total": 31899.2
+  }
+ },
+ {
+  "file": "067_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "GWW/26-27/0367",
+   "invoice_date": "2026-11-30",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0067",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 100,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 19200.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 112500.0
+    }
+   ],
+   "subtotal": 131700.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 23706.0,
+   "total": 155406.0
+  }
+ },
+ {
+  "file": "068_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0368",
+   "invoice_date": "2026-12-05",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0068",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 53600.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 4600.0
+    }
+   ],
+   "subtotal": 58200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 9878.0,
+   "total": 68078.0
+  }
+ },
+ {
+  "file": "069_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "KRI/26-27/0369",
+   "invoice_date": "2026-11-29",
+   "vendor_name": "Konkan Rubber Industries",
+   "vendor_gstin": "27YQMCJ9822K1ZB",
+   "po_number": "PO-2026-0069",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 920.0
+    }
+   ],
+   "subtotal": 920.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 46.0,
+   "total": 966.0
+  }
+ },
+ {
+  "file": "070_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0370",
+   "invoice_date": "2026-11-27",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0070",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 20,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 920.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 3520.0
+    },
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 60,
+     "rate": 1480,
+     "gst_rate": 18,
+     "amount": 88800.0
+    }
+   ],
+   "subtotal": 93240.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 16663.6,
+   "total": 109903.6
+  }
+ },
+ {
+  "file": "071_short_delivery.pdf",
+  "kind": "short_delivery",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "AB/26-27/0371",
+   "invoice_date": "2026-11-27",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08UZWWK4813L1ZQ",
+   "po_number": "PO-2026-0071",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 20,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 16800.0
+    }
+   ],
+   "subtotal": 16800.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 3024.0,
+   "total": 19824.0
+  }
+ },
+ {
+  "file": "072_billed_twice.pdf",
+  "kind": "billed_twice",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0372",
+   "invoice_date": "2026-12-05",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0072",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 50.0,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 725.0
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 20.0,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 26800.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 40.0,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 45000.0
+    }
+   ],
+   "subtotal": 72525.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 13054.5,
+   "total": 85579.5
+  }
+ },
+ {
+  "file": "073_billed_twice.pdf",
+  "kind": "billed_twice",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0373",
+   "invoice_date": "2026-11-23",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0073",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 10.0,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 2650.0
+    }
+   ],
+   "subtotal": 2650.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 477.0,
+   "total": 3127.0
+  }
+ },
+ {
+  "file": "074_billed_twice.pdf",
+  "kind": "billed_twice",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0374",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0074",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 50.0,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 13250.0
+    }
+   ],
+   "subtotal": 13250.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 2385.0,
+   "total": 15635.0
+  }
+ },
+ {
+  "file": "075_billed_twice.pdf",
+  "kind": "billed_twice",
+  "expected_issues": [
+   "QTY_ABOVE_RECEIVED"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "TC/26-27/0375",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Tungabhadra Castings",
+   "vendor_gstin": "29CFQPT7442A1Z0",
+   "po_number": "PO-2026-0075",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20.0,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 3840.0
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40.0,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 580.0
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 50.0,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 67000.0
+    }
+   ],
+   "subtotal": 71420.0,
+   "cgst": 6427.8,
+   "sgst": 6427.8,
+   "igst": 0.0,
+   "total": 84275.6
+  }
+ },
+ {
+  "file": "076_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "HPP-26-27-0376",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0076",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 134000.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 80,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 7040.0
+    }
+   ],
+   "subtotal": 141040.0,
+   "cgst": 12693.6,
+   "sgst": 12693.6,
+   "igst": 0.0,
+   "total": 166427.2
+  }
+ },
+ {
+  "file": "077_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "PE/26-27/0377",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0077",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 80,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 31200.0
+    }
+   ],
+   "subtotal": 31200.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 5616.0,
+   "total": 36816.0
+  }
+ },
+ {
+  "file": "078_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "GWW-26-27-0378",
+   "invoice_date": "2026-12-06",
+   "vendor_name": "Godavari Wire Works",
+   "vendor_gstin": "36SSBRN2429M1ZX",
+   "po_number": "PO-2026-0078",
+   "lines": [
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 60,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 2760.0
+    }
+   ],
+   "subtotal": 2760.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 138.0,
+   "total": 2898.0
+  }
+ },
+ {
+  "file": "079_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "PE/26-27/0379",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0079",
+   "lines": [
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 20,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 3840.0
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 60,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 54300.0
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 53600.0
+    }
+   ],
+   "subtotal": 111740.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 20113.2,
+   "total": 131853.2
+  }
+ },
+ {
+  "file": "080_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "VC-26-27-0380",
+   "invoice_date": "2026-11-27",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0080",
+   "lines": [
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 40,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 70400.0
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 580.0
+    }
+   ],
+   "subtotal": 70980.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 12776.4,
+   "total": 83756.4
+  }
+ },
+ {
+  "file": "081_duplicate.pdf",
+  "kind": "duplicate",
+  "expected_issues": [
+   "DUPLICATE"
+  ],
+  "expected_action": "reject",
+  "invoice": {
+   "invoice_number": "CH/26-27/0381",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0081",
+   "lines": [
+    {
+     "item_code": "PLY-310",
+     "description": "Nylon guide strip 2m",
+     "qty": 80,
+     "rate": 265,
+     "gst_rate": 18,
+     "amount": 21200.0
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 80,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 15360.0
+    },
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 870.0
+    }
+   ],
+   "subtotal": 37430.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 6737.4,
+   "total": 44167.4
+  }
+ },
+ {
+  "file": "082_wrong_gst_rate.pdf",
+  "kind": "wrong_gst_rate",
+  "expected_issues": [
+   "GST_RATE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0382",
+   "invoice_date": "2026-11-26",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0082",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 28,
+     "amount": 22500.0
+    }
+   ],
+   "subtotal": 22500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 6300.0,
+   "total": 28800.0
+  }
+ },
+ {
+  "file": "083_wrong_gst_rate.pdf",
+  "kind": "wrong_gst_rate",
+  "expected_issues": [
+   "GST_RATE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0383",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0083",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 100,
+     "rate": 1125,
+     "gst_rate": 28,
+     "amount": 112500.0
+    }
+   ],
+   "subtotal": 112500.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 31500.0,
+   "total": 144000.0
+  }
+ },
+ {
+  "file": "084_wrong_gst_rate.pdf",
+  "kind": "wrong_gst_rate",
+  "expected_issues": [
+   "GST_RATE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "HPP/26-27/0384",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-0084",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 28,
+     "amount": 90000.0
+    }
+   ],
+   "subtotal": 90000.0,
+   "cgst": 12600.0,
+   "sgst": 12600.0,
+   "igst": 0.0,
+   "total": 115200.0
+  }
+ },
+ {
+  "file": "085_wrong_gst_rate.pdf",
+  "kind": "wrong_gst_rate",
+  "expected_issues": [
+   "GST_RATE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "VC/26-27/0385",
+   "invoice_date": "2026-12-03",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0085",
+   "lines": [
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 28,
+     "amount": 72400.0
+    }
+   ],
+   "subtotal": 72400.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 20272.0,
+   "total": 92672.0
+  }
+ },
+ {
+  "file": "086_wrong_gst_type.pdf",
+  "kind": "wrong_gst_type",
+  "expected_issues": [
+   "GST_TYPE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0386",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0086",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 40,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 15600.0
+    },
+    {
+     "item_code": "TLG-802",
+     "description": "Carbide end mill 10mm",
+     "qty": 80,
+     "rate": 1760,
+     "gst_rate": 18,
+     "amount": 140800.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 3520.0
+    }
+   ],
+   "subtotal": 159920.0,
+   "cgst": 14392.8,
+   "sgst": 14392.8,
+   "igst": 0.0,
+   "total": 188705.6
+  }
+ },
+ {
+  "file": "087_wrong_gst_type.pdf",
+  "kind": "wrong_gst_type",
+  "expected_issues": [
+   "GST_TYPE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0387",
+   "invoice_date": "2026-11-25",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0087",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 50400.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 90000.0
+    }
+   ],
+   "subtotal": 140400.0,
+   "cgst": 12636.0,
+   "sgst": 12636.0,
+   "igst": 0.0,
+   "total": 165672.0
+  }
+ },
+ {
+  "file": "088_wrong_gst_type.pdf",
+  "kind": "wrong_gst_type",
+  "expected_issues": [
+   "GST_TYPE_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0388",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33XKFZN0016L1Z9",
+   "po_number": "PO-2026-0088",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 100,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 8800.0
+    }
+   ],
+   "subtotal": 8800.0,
+   "cgst": 792.0,
+   "sgst": 792.0,
+   "igst": 0.0,
+   "total": 10384.0
+  }
+ },
+ {
+  "file": "089_wrong_gstin.pdf",
+  "kind": "wrong_gstin",
+  "expected_issues": [
+   "GSTIN_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0389",
+   "invoice_date": "2026-12-04",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08EGHLJ8294B1ZD",
+   "po_number": "PO-2026-0089",
+   "lines": [
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 20,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 1760.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 80,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 3680.0
+    },
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 40,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 33600.0
+    }
+   ],
+   "subtotal": 39040.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 6548.8,
+   "total": 45588.8
+  }
+ },
+ {
+  "file": "090_wrong_gstin.pdf",
+  "kind": "wrong_gstin",
+  "expected_issues": [
+   "GSTIN_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "PE/26-27/0390",
+   "invoice_date": "2026-11-21",
+   "vendor_name": "Periyar Electricals",
+   "vendor_gstin": "33ZJRUR7910C1Z5",
+   "po_number": "PO-2026-0090",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 39000.0
+    }
+   ],
+   "subtotal": 39000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 7020.0,
+   "total": 46020.0
+  }
+ },
+ {
+  "file": "091_wrong_gstin.pdf",
+  "kind": "wrong_gstin",
+  "expected_issues": [
+   "GSTIN_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "AB/26-27/0391",
+   "invoice_date": "2026-12-08",
+   "vendor_name": "Aravalli Bearings",
+   "vendor_gstin": "08YMGJQ9771E1Z8",
+   "po_number": "PO-2026-0091",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 20,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 26800.0
+    }
+   ],
+   "subtotal": 26800.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 4824.0,
+   "total": 31624.0
+  }
+ },
+ {
+  "file": "092_wrong_gstin.pdf",
+  "kind": "wrong_gstin",
+  "expected_issues": [
+   "GSTIN_MISMATCH"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "NF/26-27/0392",
+   "invoice_date": "2026-11-22",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33QVFSH6875A1Z6",
+   "po_number": "PO-2026-0092",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 80,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 67200.0
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 80,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 72400.0
+    },
+    {
+     "item_code": "PRT-915",
+     "description": "Machined spacer ring",
+     "qty": 40,
+     "rate": 88,
+     "gst_rate": 18,
+     "amount": 3520.0
+    }
+   ],
+   "subtotal": 143120.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 25761.6,
+   "total": 168881.6
+  }
+ },
+ {
+  "file": "093_unknown_po.pdf",
+  "kind": "unknown_po",
+  "expected_issues": [
+   "UNKNOWN_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "VC/26-27/0393",
+   "invoice_date": "2026-11-20",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-8093",
+   "lines": [
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 20,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 22500.0
+    },
+    {
+     "item_code": "PKG-040",
+     "description": "Corrugated carton 5-ply",
+     "qty": 100,
+     "rate": 46,
+     "gst_rate": 5,
+     "amount": 4600.0
+    },
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 60,
+     "rate": 1480,
+     "gst_rate": 18,
+     "amount": 88800.0
+    }
+   ],
+   "subtotal": 115900.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 20264.0,
+   "total": 136164.0
+  }
+ },
+ {
+  "file": "094_unknown_po.pdf",
+  "kind": "unknown_po",
+  "expected_issues": [
+   "UNKNOWN_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0394",
+   "invoice_date": "2026-11-24",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-8094",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 60,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 870.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 80,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 90000.0
+    }
+   ],
+   "subtotal": 90870.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 16356.6,
+   "total": 107226.6
+  }
+ },
+ {
+  "file": "095_unknown_po.pdf",
+  "kind": "unknown_po",
+  "expected_issues": [
+   "UNKNOWN_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0395",
+   "invoice_date": "2026-11-28",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-8095",
+   "lines": [
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 100,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 39000.0
+    }
+   ],
+   "subtotal": 39000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 7020.0,
+   "total": 46020.0
+  }
+ },
+ {
+  "file": "096_unknown_po.pdf",
+  "kind": "unknown_po",
+  "expected_issues": [
+   "UNKNOWN_PO"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "HPP/26-27/0396",
+   "invoice_date": "2026-11-27",
+   "vendor_name": "Hampi Precision Parts",
+   "vendor_gstin": "29XUUJH1077J1ZQ",
+   "po_number": "PO-2026-8096",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 100,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 134000.0
+    },
+    {
+     "item_code": "RBR-277",
+     "description": "NBR gasket sheet",
+     "qty": 60,
+     "rate": 390,
+     "gst_rate": 18,
+     "amount": 23400.0
+    },
+    {
+     "item_code": "HYD-630",
+     "description": "Hydraulic hose assembly",
+     "qty": 60,
+     "rate": 1125,
+     "gst_rate": 18,
+     "amount": 67500.0
+    }
+   ],
+   "subtotal": 224900.0,
+   "cgst": 20241.0,
+   "sgst": 20241.0,
+   "igst": 0.0,
+   "total": 265382.0
+  }
+ },
+ {
+  "file": "097_wrong_total.pdf",
+  "kind": "wrong_total",
+  "expected_issues": [
+   "ARITHMETIC_ERROR"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "NF/26-27/0397",
+   "invoice_date": "2026-12-09",
+   "vendor_name": "Nilgiri Fasteners",
+   "vendor_gstin": "33SJDYJ0086A1ZX",
+   "po_number": "PO-2026-0097",
+   "lines": [
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 80,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 107200.0
+    },
+    {
+     "item_code": "BRG-405",
+     "description": "Deep groove ball bearing 6205",
+     "qty": 100,
+     "rate": 192,
+     "gst_rate": 18,
+     "amount": 19200.0
+    }
+   ],
+   "subtotal": 126400.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 22752.0,
+   "total": 151852.0
+  }
+ },
+ {
+  "file": "098_wrong_total.pdf",
+  "kind": "wrong_total",
+  "expected_issues": [
+   "ARITHMETIC_ERROR"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "CH/26-27/0398",
+   "invoice_date": "2026-12-05",
+   "vendor_name": "Chambal Hydraulics",
+   "vendor_gstin": "08FMXRD1757G1ZH",
+   "po_number": "PO-2026-0098",
+   "lines": [
+    {
+     "item_code": "CST-101",
+     "description": "Bearing housing casting",
+     "qty": 60,
+     "rate": 840,
+     "gst_rate": 18,
+     "amount": 50400.0
+    },
+    {
+     "item_code": "ELC-714",
+     "description": "Proximity sensor M18",
+     "qty": 40,
+     "rate": 1340,
+     "gst_rate": 18,
+     "amount": 53600.0
+    }
+   ],
+   "subtotal": 104000.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 18720.0,
+   "total": 123620.0
+  }
+ },
+ {
+  "file": "099_wrong_total.pdf",
+  "kind": "wrong_total",
+  "expected_issues": [
+   "ARITHMETIC_ERROR"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "VC/26-27/0399",
+   "invoice_date": "2026-12-07",
+   "vendor_name": "Vindhya Coatings",
+   "vendor_gstin": "23SWUFA3229M1ZF",
+   "po_number": "PO-2026-0099",
+   "lines": [
+    {
+     "item_code": "COT-118",
+     "description": "Epoxy primer 5L",
+     "qty": 100,
+     "rate": 1480,
+     "gst_rate": 18,
+     "amount": 148000.0
+    },
+    {
+     "item_code": "WIR-512",
+     "description": "Copper winding wire 1kg",
+     "qty": 60,
+     "rate": 905,
+     "gst_rate": 18,
+     "amount": 54300.0
+    }
+   ],
+   "subtotal": 202300.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 36414.0,
+   "total": 239614.0
+  }
+ },
+ {
+  "file": "100_wrong_total.pdf",
+  "kind": "wrong_total",
+  "expected_issues": [
+   "ARITHMETIC_ERROR"
+  ],
+  "expected_action": "hold",
+  "invoice": {
+   "invoice_number": "ST/26-27/0400",
+   "invoice_date": "2026-12-03",
+   "vendor_name": "Satpura Tooling",
+   "vendor_gstin": "27LBKZN9807L1Z3",
+   "po_number": "PO-2026-0100",
+   "lines": [
+    {
+     "item_code": "FST-220",
+     "description": "Hex bolt M12 zinc plated",
+     "qty": 40,
+     "rate": 14.5,
+     "gst_rate": 18,
+     "amount": 580.0
+    }
+   ],
+   "subtotal": 580.0,
+   "cgst": 0.0,
+   "sgst": 0.0,
+   "igst": 104.4,
+   "total": 2484.4
+  }
+ }
+]
