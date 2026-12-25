@@ -53,6 +53,9 @@ def make_chat_model():
     if config.LLM_PROVIDER == "huggingface":
         from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
         return ChatHuggingFace(llm=HuggingFaceEndpoint(repo_id=config.LLM_MODEL, task="text-generation", max_new_tokens=2048, **extra))
+    if config.LLM_PROVIDER == "ollama":
+        # Ollama silently cuts off a prompt longer than num_ctx, and its own default can be too small for the evidence.
+        extra |= {"base_url": config.OLLAMA_BASE_URL, "num_ctx": config.OLLAMA_NUM_CTX}
     from langchain.chat_models import init_chat_model
     provider = {"gemini": "google_genai"}.get(config.LLM_PROVIDER, config.LLM_PROVIDER)
     return init_chat_model(config.LLM_MODEL, model_provider=provider, **extra)

@@ -4,7 +4,7 @@
 
 An AI agent that investigates supplier invoices before they are paid. It compares each invoice with the purchase order and the goods received, finds out why something does not match, and asks a person to decide.
 
-**Stack:** LangGraph, FastAPI, React (plain JavaScript and CSS), MongoDB Atlas. Works with Groq, OpenAI, Claude, Gemini or Hugging Face.
+**Stack:** LangGraph, FastAPI, React (plain JavaScript and CSS), MongoDB Atlas. Works with Groq, Ollama, OpenAI, Claude, Gemini or Hugging Face.
 
 ```text
 extract -> validate -> match ---------------------------> post       clean invoice
@@ -58,12 +58,22 @@ Restart the backend. The top bar shows the active model.
 | Provider | `LLM_PROVIDER` | Key |
 |---|---|---|
 | Groq | `groq` | `GROQ_API_KEY` |
+| Ollama (your own computer) | `ollama` | none |
 | OpenAI | `openai` | `OPENAI_API_KEY` |
 | Claude | `anthropic` | `ANTHROPIC_API_KEY` |
 | Gemini | `gemini` | `GOOGLE_API_KEY` |
 | Hugging Face | `huggingface` | `HUGGINGFACEHUB_API_TOKEN` |
 
 The model must support tool calling. A clean invoice needs 1 model call and an investigated one usually needs 4 to 6, so check your provider's free limits.
+
+**Ollama, with no key and no limit:** install [Ollama](https://ollama.com), run `ollama pull qwen2.5:7b` (4.7 GB), then set:
+
+```bash
+LLM_PROVIDER=ollama
+LLM_MODEL=qwen2.5:7b
+```
+
+It is slower than a hosted model, and it works only when the backend runs on the same computer. Use a hosted provider on Render.
 
 ## 3. Connect MongoDB Atlas
 

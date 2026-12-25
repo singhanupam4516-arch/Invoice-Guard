@@ -13,10 +13,14 @@ DATA_DIR = BACKEND_DIR / "data"
 MONGODB_URI = os.getenv("MONGODB_URI", "memory://")
 MONGODB_DB = os.getenv("MONGODB_DB", "invoiceguard")
 
-# demo | groq | openai | anthropic | gemini | huggingface
+# demo | groq | ollama | openai | anthropic | gemini | huggingface
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "demo").strip().lower()
 LLM_MODEL = os.getenv("LLM_MODEL", "").strip()
 LLM_TEMPERATURE = os.getenv("LLM_TEMPERATURE", "").strip()  # blank = provider default
+
+# Only used when LLM_PROVIDER=ollama (a model on your own computer).
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").strip()
+OLLAMA_NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "8192"))
 
 # keyword | huggingface
 CONTRACT_SEARCH = os.getenv("CONTRACT_SEARCH", "keyword").strip().lower()
