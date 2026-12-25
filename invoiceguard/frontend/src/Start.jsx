@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "./api.js";
 
-export default function Start({ onStarted }) {
+export default function Start({ ready, hasInvoices, onStarted, onClear }) {
   const [samples, setSamples] = useState([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const input = useRef(null);
 
-  useEffect(() => { api.samples().then(setSamples).catch(() => {}); }, []);
+  useEffect(() => { if (ready) api.samples().then(setSamples).catch((e) => setError(e.message)); }, [ready]);
 
   async function run(action) {
     setBusy(true);
@@ -29,7 +29,7 @@ export default function Start({ onStarted }) {
       </p>
       <input ref={input} type="file" accept="application/pdf" hidden
         onChange={(e) => { const file = e.target.files[0]; e.target.value = ""; if (file) run(() => api.upload(file)); }} />
-      <button className="primary" disabled={busy} onClick={() => input.current.click()}>Choose a PDF invoice</button>
+      <button className="primary" disabled={busy || !ready} onClick={() => input.current.click()}>Choose a PDF invoice</button>
       <span className="muted beside">Up to 2 MB and 5 pages. The PDF needs selectable text.</span>
       {error && <p className="notice" role="alert">{error}</p>}
 
@@ -43,7 +43,12 @@ export default function Start({ onStarted }) {
           </li>
         ))}
       </ul>
-      <p className="muted">Running a sample a second time flags it as a duplicate, because the first copy is already in the system.</p>
+      {ready && (
+        <p className="muted">
+          Only this browser can see the invoices you run. Running a sample twice flags the second one as a duplicate.
+          {hasInvoices && <> <button className="plain" disabled={busy} onClick={onClear}>Start again with an empty list</button></>}
+        </p>
+      )}
     </section>
   );
 }

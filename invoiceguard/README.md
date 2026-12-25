@@ -1,5 +1,7 @@
 # InvoiceGuard
 
+**Live demo:** https://invoiceguard-three.vercel.app (the free server may need about a minute to wake up)
+
 An AI agent that investigates supplier invoices before they are paid. It compares each invoice with the purchase order and the goods received, finds out why something does not match, and asks a person to decide.
 
 **Stack:** LangGraph, FastAPI, React (plain JavaScript and CSS), MongoDB Atlas. Works with Groq, OpenAI, Claude, Gemini or Hugging Face.
@@ -107,6 +109,7 @@ Read `backend/app/graph.py` first. It is the heart of the project.
 | Resume | `continue_run` in `runner.py` | After a crash, finished steps are not repeated |
 | Retry policy | `RetryPolicy` in `build_graph` | Rate limits and network errors |
 | Streaming | `runner.py` and `/events` | Live timeline in React |
+| Runtime config | `run_tools` and `get_billing_history` | Passes the visitor's workspace to a tool without the model seeing it |
 
 ### Files
 
@@ -128,7 +131,7 @@ frontend/src/            React screens
 
 - Reads PDFs with selectable text, not scans.
 - The data is synthetic, so real invoices will score lower.
-- No user accounts. The reviewer types a name, and `ACCESS_CODE` only protects uploads and decisions. **Anyone with the link can read invoices, so never upload real ones to a public deployment.**
+- No user accounts. Each browser gets a random visitor ID and sees only its own invoices. That separates demo visitors, but it is not a login, so do not upload real invoices to a public deployment.
 - Run one backend process. Crash recovery and the posting lock assume it.
 - GST rules are simplified: place of supply is the buyer's state, with no cess, reverse charge or credit notes.
 

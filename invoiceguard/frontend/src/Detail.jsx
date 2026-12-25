@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { api, fileUrl, followRun } from "./api.js";
+import { api, followRun } from "./api.js";
 import Compare from "./Compare.jsx";
 import Evidence from "./Evidence.jsx";
 import Review from "./Review.jsx";
@@ -16,13 +16,14 @@ export default function Detail({ id, onChange }) {
   const load = useCallback(() => api.invoice(id).then(setDoc).catch((e) => setError(e.message)), [id]);
 
   useEffect(() => { load(); }, [load]);
-  useEffect(() => followRun(id, lastSeq.current, {
+  useEffect(() => followRun(id, () => lastSeq.current, {
     onEvent: (event) => {
       if (event.seq <= lastSeq.current) return;
       lastSeq.current = event.seq;
       setEvents((all) => [...all, event]);
     },
     onStep: setStep,
+    onError: (e) => setError(e.message),
     onDone: () => { setStep(""); load(); onChange(); },
   }), [id, run, load, onChange]);
 
@@ -38,7 +39,12 @@ export default function Detail({ id, onChange }) {
     }
   }
 
-  if (!doc) return error ? <p className="notice" role="alert">{error}</p> : <p className="muted pad">Opening the invoice</p>;
+  if (!doc) return error ? (
+    <div className="notice" role="alert">
+      <p>{error} Invoices open only in the browser that ran them, and the demo server clears old ones.</p>
+      <p><a href="#/">Go to the start page</a></p>
+    </div>
+  ) : <p className="muted pad">Opening the invoice</p>;
   const { invoice, status } = doc;
 
   return (
@@ -88,7 +94,7 @@ export default function Detail({ id, onChange }) {
             ))}
             {status === "processing" && <li className="now"><strong>{STEP[step] || "Starting"}</strong></li>}
           </ol>
-          <p><a href={fileUrl(id)} target="_blank" rel="noreferrer">Open the original PDF</a></p>
+          <p><button className="plain" onClick={() => api.openFile(id).catch((e) => setError(e.message))}>Open the original PDF</button></p>
           <Checkpoints key={status} id={id} calls={doc.llm_calls} />
         </aside>
       </div>

@@ -7,7 +7,7 @@ import json
 import sys
 
 from app import config
-from app.db import ensure_indexes, get_db
+from app.db import SEED_WORKSPACE, ensure_indexes, get_db
 from app.rules import duplicate_key
 
 KEYS = {"vendors": "vendor_id", "contract_chunks": "chunk_id", "purchase_orders": "po_number", "goods_receipts": "grn_number", "ledger": "entry_id"}
@@ -20,7 +20,7 @@ def seed(db, reset=False):
             db[name].delete_many({})
     data = json.loads((config.DATA_DIR / "seed.json").read_text(encoding="utf-8"))
     for entry in data["ledger"]:
-        entry.update(status="posted", approved_by="seed data", duplicate_key=duplicate_key(entry["vendor_gstin"], entry["invoice_number"]))
+        entry.update(workspace=SEED_WORKSPACE, status="posted", approved_by="seed data", duplicate_key=duplicate_key(entry["vendor_gstin"], entry["invoice_number"]))
     if config.CONTRACT_SEARCH == "huggingface":
         from app.tools import get_embedder
         chunks = data["contract_chunks"]

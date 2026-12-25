@@ -15,6 +15,7 @@ import pytest
 URI = os.getenv("TEST_MONGODB_URI")
 pytestmark = pytest.mark.skipif(not URI, reason="set TEST_MONGODB_URI to run")
 BASE, NAME = "http://127.0.0.1:8099", "invoiceguard_restart_test"
+HEADERS = {"X-Visitor-Id": "restart-test-visitor"}
 
 # A server whose agent is slow, so there is time to kill it in the middle.
 SERVER = """
@@ -49,7 +50,7 @@ def crash(proc):
 
 def wait(invoice_id, status):
     for _ in range(150):
-        doc = httpx.get(f"{BASE}/api/invoices/{invoice_id}").json()
+        doc = httpx.get(f"{BASE}/api/invoices/{invoice_id}", headers=HEADERS).json()
         if doc["status"] == status:
             return doc
         time.sleep(0.2)
@@ -63,7 +64,7 @@ def test_crash_midway_and_while_waiting(tmp_path):
     proc = boot(30, tmp_path / "one")
     try:
         name = next(s["file"] for s in httpx.get(BASE + "/api/samples").json() if "price_allowed" in s["file"])
-        invoice_id = httpx.post(f"{BASE}/api/samples/{name}").json()["id"]
+        invoice_id = httpx.post(f"{BASE}/api/samples/{name}", headers=HEADERS).json()["id"]
         for _ in range(100):
             if "INVESTIGATE" in (tmp_path / "one").read_text():
                 break
@@ -76,7 +77,7 @@ def test_crash_midway_and_while_waiting(tmp_path):
         crash(proc)                                                    # crash 2: waiting for a person
 
         proc = boot(0, tmp_path / "three")
-        assert httpx.post(f"{BASE}/api/invoices/{invoice_id}/decision", json={"action": "pay", "reviewer": "Asha"}).status_code == 200
+        assert httpx.post(f"{BASE}/api/invoices/{invoice_id}/decision", json={"action": "pay", "reviewer": "Asha"}, headers=HEADERS).status_code == 200
         wait(invoice_id, "posted")
         assert client[NAME].ledger.count_documents({"_id": invoice_id}) == 1
     finally:
