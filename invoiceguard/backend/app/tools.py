@@ -2,9 +2,11 @@
 import json
 import re
 
+from langchain_core.runnables import RunnableConfig
 from langchain_core.tools import tool
 
 from . import config
+from .db import visible_ledger
 
 
 def clean(doc):
@@ -46,9 +48,11 @@ def build_tools(db):
         return json.dumps(found or {"error": f"No goods receipts for {po_number}"})
 
     @tool
-    def get_billing_history(po_number: str) -> str:
+    def get_billing_history(po_number: str, run: RunnableConfig) -> str:
         """Get invoices already posted for payment against a purchase order."""
-        found = [{k: e[k] for k in ("invoice_number", "invoice_date", "total", "lines", "vendor_gstin")} for e in db.ledger.find({"po_number": po_number})]
+        # The workspace comes from our code, never from the model, so the agent cannot read another visitor's bills.
+        mine = {"po_number": po_number, **visible_ledger(run["configurable"]["workspace"])}
+        found = [{k: e[k] for k in ("invoice_number", "invoice_date", "total", "lines", "vendor_gstin")} for e in db.ledger.find(mine)]
         return json.dumps(found or {"result": f"Nothing posted yet against {po_number}"})
 
     @tool

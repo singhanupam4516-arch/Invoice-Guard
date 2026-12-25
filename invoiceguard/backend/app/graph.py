@@ -20,6 +20,7 @@ from langgraph.types import Command, RetryPolicy, interrupt
 from pymongo.errors import DuplicateKeyError
 
 from . import config, rules
+from .db import visible_ledger, workspace_of
 from .llm import LLMOutputError
 from .tools import build_tools
 
@@ -52,16 +53,18 @@ def build_graph(db, brain, checkpointer, tools=None):
         inv = state["invoice"]
         key = rules.duplicate_key(inv["vendor_gstin"], inv["invoice_number"])
         me = db.invoices.find_one({"_id": state["invoice_id"]})
-        duplicate = db.ledger.find_one({"duplicate_key": key, "_id": {"$ne": state["invoice_id"]}})
+        workspace = workspace_of(db, state["invoice_id"])
+        ledger = {"_id": {"$ne": state["invoice_id"]}, **visible_ledger(workspace)}
+        duplicate = db.ledger.find_one({"duplicate_key": key, **ledger})
         if not duplicate:
             # Also catch a copy that is still in progress. Only the later upload is flagged.
-            for other in db.invoices.find({"duplicate_key": key, "_id": {"$ne": state["invoice_id"]},
+            for other in db.invoices.find({"workspace": me.get("workspace"), "duplicate_key": key, "_id": {"$ne": state["invoice_id"]},
                                            "status": {"$in": ["processing", "awaiting_approval"]}}):
                 if (other["created_at"], other["_id"]) < (me["created_at"], me["_id"]):
                     duplicate = {"invoice_number": inv["invoice_number"], "status": "uploaded earlier, still open"}
         po = db.purchase_orders.find_one({"po_number": inv["po_number"]}) if inv["po_number"] else None
         receipts = list(db.goods_receipts.find({"po_number": inv["po_number"]})) if po else []
-        billed = list(db.ledger.find({"po_number": inv["po_number"], "_id": {"$ne": state["invoice_id"]}})) if po else []
+        billed = list(db.ledger.find({"po_number": inv["po_number"], **ledger})) if po else []
         return rules.match_invoice(inv, po, receipts, billed, duplicate)
 
     def extract(state: State):
@@ -120,9 +123,10 @@ def build_graph(db, brain, checkpointer, tools=None):
         """Run each requested tool and file the result as numbered evidence."""
         messages, evidence = [], []
         start = len(state.get("evidence", []))
+        run = {"configurable": {"workspace": workspace_of(db, state["invoice_id"])}}
         for call in state["messages"][-1].tool_calls:
             try:
-                result = tools_by_name[call["name"]].invoke(call["args"])
+                result = tools_by_name[call["name"]].invoke(call["args"], run)
             except Exception as error:  # a bad argument goes back to the model, it does not crash the run
                 result = json.dumps({"error": f"{type(error).__name__}: {str(error)[:200]}"})
             evidence_id = f"E{start + len(evidence) + 1}"
@@ -163,6 +167,7 @@ def build_graph(db, brain, checkpointer, tools=None):
                 if found:
                     return Command(goto="investigate", update={"issues": found, "comparison": rows})
             entry = {
+                "workspace": workspace_of(db, state["invoice_id"]),
                 "invoice_number": inv["invoice_number"], "invoice_date": inv["invoice_date"], "vendor_gstin": inv["vendor_gstin"],
                 "po_number": inv["po_number"], "total": inv["total"], "status": "posted",
                 "lines": [{"item_code": l["item_code"], "qty": l["qty"], "rate": l["rate"]} for l in inv["lines"]],

@@ -5,6 +5,8 @@ from pymongo import ASCENDING, MongoClient
 
 from . import config
 
+SEED_WORKSPACE = "seed"
+
 
 @lru_cache
 def get_client():
@@ -27,12 +29,26 @@ def get_checkpointer():
     return MongoDBSaver(get_client(), db_name=config.MONGODB_DB)
 
 
+def workspace_of(db, invoice_id: str) -> str:
+    """Each visitor has a private workspace. Runs outside the web app share one called 'local'."""
+    return (db.invoices.find_one({"_id": invoice_id}, {"workspace": 1}) or {}).get("workspace", "local")
+
+
+def visible_ledger(workspace: str) -> dict:
+    """A visitor sees the sample company's history plus what they posted themselves."""
+    return {"workspace": {"$in": [SEED_WORKSPACE, workspace]}}
+
+
 def ensure_indexes(db):
+    # Databases made before workspaces existed: remove the old index and label the sample history.
+    if "duplicate_key_1" in db.ledger.index_information():
+        db.ledger.drop_index("duplicate_key_1")
+    db.ledger.update_many({"workspace": {"$exists": False}, "approved_by": "seed data"}, {"$set": {"workspace": SEED_WORKSPACE}})
     # The unique index is the last line of defence against paying twice.
-    db.ledger.create_index([("duplicate_key", ASCENDING)], unique=True)
+    db.ledger.create_index([("workspace", ASCENDING), ("duplicate_key", ASCENDING)], unique=True)
     db.ledger.create_index([("po_number", ASCENDING)])
     db.goods_receipts.create_index([("po_number", ASCENDING)])
     db.contract_chunks.create_index([("vendor_id", ASCENDING)])
     db.events.create_index([("invoice_id", ASCENDING), ("seq", ASCENDING)])
-    db.invoices.create_index([("duplicate_key", ASCENDING)])
+    db.invoices.create_index([("workspace", ASCENDING), ("duplicate_key", ASCENDING)])
     db.invoices.create_index([("created_at", ASCENDING)])

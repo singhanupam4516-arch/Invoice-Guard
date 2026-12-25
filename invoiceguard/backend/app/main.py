@@ -4,6 +4,7 @@ import hmac
 import io
 import json
 import logging
+import re
 import uuid
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
@@ -56,15 +57,23 @@ def require_code(x_access_code: str = Header(default="")):
         raise HTTPException(401, "Enter the access code to do this.")
 
 
-def load(db, invoice_id):
-    doc = db.invoices.find_one({"_id": invoice_id})
+def visitor(x_visitor_id: str = Header(default="")) -> str:
+    """A random ID made by the browser. It works like a key: whoever has it sees that workspace."""
+    if not re.fullmatch(r"[A-Za-z0-9-]{16,64}", x_visitor_id):
+        raise HTTPException(400, "The visitor ID is missing. Reload the page.")
+    return x_visitor_id
+
+
+def load(db, invoice_id, workspace):
+    # Someone else's invoice looks exactly like one that does not exist.
+    doc = db.invoices.find_one({"_id": invoice_id, "workspace": workspace})
     if not doc:
         raise HTTPException(404, "Invoice not found.")
     return doc
 
 
 def public(doc):
-    out = {k: v for k, v in doc.items() if k not in ("_id", "event_seq", "pending_decision", "duplicate_key")}
+    out = {k: v for k, v in doc.items() if k not in ("_id", "event_seq", "pending_decision", "duplicate_key", "workspace")}
     return {"id": doc["_id"], **out}
 
 
@@ -83,7 +92,7 @@ def pdf_text(content: bytes) -> str:
     return text
 
 
-def start_run(request: Request, filename: str, content: bytes):
+def start_run(request: Request, workspace: str, filename: str, content: bytes):
     db = db_of(request)
     today = datetime.now(timezone.utc).date().isoformat()
     if db.invoices.count_documents({"created_at": {"$gte": today}}) >= config.MAX_RUNS_PER_DAY:
@@ -91,7 +100,7 @@ def start_run(request: Request, filename: str, content: bytes):
     text = pdf_text(content)
     invoice_id = uuid.uuid4().hex[:12]
     db.invoice_files.insert_one({"_id": invoice_id, "filename": filename, "content": Binary(content), "text": text})
-    db.invoices.insert_one({"_id": invoice_id, "filename": filename, "status": "processing", "current_step": "extract",
+    db.invoices.insert_one({"_id": invoice_id, "workspace": workspace, "filename": filename, "status": "processing", "current_step": "extract",
                             "event_seq": 0, "created_at": now(), "updated_at": now()})
     request.app.state.runner.submit(invoice_id, {"invoice_id": invoice_id})
     return {"id": invoice_id}
@@ -104,20 +113,20 @@ def health():
 
 
 @app.get("/api/invoices")
-def list_invoices(request: Request):
+def list_invoices(request: Request, workspace: str = Depends(visitor)):
     fields = {"filename": 1, "status": 1, "created_at": 1, "invoice.invoice_number": 1, "invoice.vendor_name": 1, "invoice.total": 1,
               "issues": 1, "proposal.action": 1, "current_step": 1}
-    return [public(d) for d in db_of(request).invoices.find({}, fields).sort("created_at", -1).limit(200)]
+    return [public(d) for d in db_of(request).invoices.find({"workspace": workspace}, fields).sort("created_at", -1).limit(200)]
 
 
 @app.post("/api/invoices", dependencies=[Depends(require_code)], status_code=201)
-def upload_invoice(request: Request, file: UploadFile = File(...)):
+def upload_invoice(request: Request, file: UploadFile = File(...), workspace: str = Depends(visitor)):
     content = file.file.read(config.MAX_UPLOAD_BYTES + 1)
     if len(content) > config.MAX_UPLOAD_BYTES:
         raise HTTPException(413, "The file is larger than 2 MB.")
     if not content.startswith(b"%PDF-"):
         raise HTTPException(400, "Upload a PDF file.")
-    return start_run(request, (file.filename or "invoice.pdf")[:120], content)
+    return start_run(request, workspace, (file.filename or "invoice.pdf")[:120], content)
 
 
 @app.get("/api/samples")
@@ -126,20 +135,21 @@ def list_samples():
 
 
 @app.post("/api/samples/{name}", dependencies=[Depends(require_code)], status_code=201)
-def run_sample(name: str, request: Request):
+def run_sample(name: str, request: Request, workspace: str = Depends(visitor)):
     # Look the name up in the list, so a path can never be passed in.
     if name not in {s["file"] for s in list_samples()}:
         raise HTTPException(404, "Sample not found.")
-    return start_run(request, name, (SAMPLES_DIR / name).read_bytes())
+    return start_run(request, workspace, name, (SAMPLES_DIR / name).read_bytes())
 
 
 @app.get("/api/invoices/{invoice_id}")
-def get_invoice(invoice_id: str, request: Request):
-    return public(load(db_of(request), invoice_id))
+def get_invoice(invoice_id: str, request: Request, workspace: str = Depends(visitor)):
+    return public(load(db_of(request), invoice_id, workspace))
 
 
 @app.get("/api/invoices/{invoice_id}/file")
-def get_file(invoice_id: str, request: Request):
+def get_file(invoice_id: str, request: Request, workspace: str = Depends(visitor)):
+    load(db_of(request), invoice_id, workspace)
     doc = db_of(request).invoice_files.find_one({"_id": invoice_id})
     if not doc:
         raise HTTPException(404, "File not found.")
@@ -148,10 +158,10 @@ def get_file(invoice_id: str, request: Request):
 
 
 @app.get("/api/invoices/{invoice_id}/events")
-async def stream_events(invoice_id: str, request: Request, after: int = 0):
+async def stream_events(invoice_id: str, request: Request, after: int = 0, workspace: str = Depends(visitor)):
     """Server-Sent Events. Reads from the database, so closing the tab never stops the run."""
     db = db_of(request)
-    await asyncio.to_thread(load, db, invoice_id)
+    await asyncio.to_thread(load, db, invoice_id, workspace)
 
     async def generate():
         seq, step, idle = after, None, 0.0
@@ -184,9 +194,9 @@ class Decision(BaseModel):
 
 
 @app.post("/api/invoices/{invoice_id}/decision", dependencies=[Depends(require_code)])
-def decide(invoice_id: str, body: Decision, request: Request):
+def decide(invoice_id: str, body: Decision, request: Request, workspace: str = Depends(visitor)):
     db = db_of(request)
-    doc = load(db, invoice_id)
+    doc = load(db, invoice_id, workspace)
     if doc["status"] == "awaiting_approval" and body.action not in doc["allowed_actions"]:
         raise HTTPException(409, f"Policy does not allow '{body.action}' for this invoice.")
     decision = {**body.model_dump(), "decided_at": now()}
@@ -200,9 +210,9 @@ def decide(invoice_id: str, body: Decision, request: Request):
 
 
 @app.post("/api/invoices/{invoice_id}/retry", dependencies=[Depends(require_code)])
-def retry(invoice_id: str, request: Request):
+def retry(invoice_id: str, request: Request, workspace: str = Depends(visitor)):
     db = db_of(request)
-    load(db, invoice_id)
+    load(db, invoice_id, workspace)
     if not db.invoices.find_one_and_update({"_id": invoice_id, "status": "failed"}, {"$set": {"status": "processing"}}):
         raise HTTPException(409, "Only a failed run can be continued.")
     request.app.state.runner.continue_run(invoice_id)
@@ -210,9 +220,9 @@ def retry(invoice_id: str, request: Request):
 
 
 @app.get("/api/invoices/{invoice_id}/checkpoints")
-def checkpoints(invoice_id: str, request: Request):
+def checkpoints(invoice_id: str, request: Request, workspace: str = Depends(visitor)):
     """The saved states LangGraph can resume from."""
-    load(db_of(request), invoice_id)
+    load(db_of(request), invoice_id, workspace)
     runner = request.app.state.runner
     return [{"step": s.metadata.get("step"), "next": list(s.next), "saved_at": s.created_at, "id": s.config["configurable"]["checkpoint_id"]}
             for s in runner.graph.get_state_history(runner.config(invoice_id))]

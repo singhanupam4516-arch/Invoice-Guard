@@ -11,7 +11,7 @@ from app.main import app
 @pytest.fixture
 def client():
     db_module.get_client.cache_clear()
-    with TestClient(app) as c:
+    with TestClient(app, headers={"X-Visitor-Id": "visitor-one-0000"}) as c:
         yield c
 
 
@@ -81,3 +81,30 @@ def test_failed_run_continues_from_checkpoint(client, monkeypatch):
     monkeypatch.setattr(DemoBrain, "propose", propose)
     assert client.post(f"/api/invoices/{invoice_id}/retry").status_code == 200
     assert wait(client, invoice_id)["status"] == "awaiting_approval" and len(calls) == 1
+
+
+def test_visitors_are_separate(client):
+    """The same sample works for two people, and neither can see or change the other's invoice."""
+    other = {"X-Visitor-Id": "visitor-two-0000"}
+    first = start(client, "price_allowed")
+    wait(client, first)
+    client.post(f"/api/invoices/{first}/decision", json={"action": "pay", "reviewer": "Asha"})
+    assert wait(client, first)["status"] == "posted"
+
+    assert client.get("/api/invoices", headers=other).json() == []
+    for path in ("", "/file", "/events", "/checkpoints"):
+        assert client.get(f"/api/invoices/{first}{path}", headers=other).status_code == 404
+    assert client.post(f"/api/invoices/{first}/decision", json={"action": "hold", "reviewer": "Ravi"}, headers=other).status_code == 404
+
+    client.headers.update(other)
+    second = start(client, "price_allowed")
+    assert [i["code"] for i in wait(client, second)["issues"]] == ["PRICE_ABOVE_PO"]      # not a duplicate for them
+    client.post(f"/api/invoices/{second}/decision", json={"action": "pay", "reviewer": "Ravi"})
+    assert wait(client, second)["status"] == "posted"
+    third = start(client, "price_allowed")
+    assert [i["code"] for i in wait(client, third)["issues"]] == ["DUPLICATE"]            # but still one within a workspace
+
+
+def test_visitor_id_is_required(client):
+    for bad in ("", "seed", "short", "x" * 65):
+        assert client.get("/api/invoices", headers={"X-Visitor-Id": bad}).status_code == 400

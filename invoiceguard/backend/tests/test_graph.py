@@ -132,3 +132,21 @@ def test_huggingface_uses_a_forced_tool_call(db, monkeypatch):
     monkeypatch.setattr(config, "LLM_PROVIDER", "huggingface")
     _, _, state = run(db, [label("clean")["invoice"]], "clean")
     assert state["status"] == "posted"
+
+
+def test_agent_cannot_choose_whose_bills_it_reads(db):
+    tool = next(t for t in build_tools(db) if t.name == "get_billing_history")
+    assert list(tool.args) == ["po_number"]                                               # the model never sees a workspace setting
+    db.ledger.insert_one({"_id": "x", "workspace": "someone-else", "po_number": "PO-9", "invoice_number": "SECRET", "invoice_date": "", "total": 1,
+                          "lines": [], "vendor_gstin": "", "duplicate_key": "k"})
+    read = lambda who: tool.invoke({"po_number": "PO-9"}, {"configurable": {"workspace": who}})
+    assert "SECRET" not in read("me") and "SECRET" in read("someone-else")
+
+
+def test_older_database_is_upgraded(db):
+    from app.db import ensure_indexes
+    db.ledger.update_many({}, {"$unset": {"workspace": ""}})
+    db.ledger.create_index("duplicate_key", unique=True)
+    ensure_indexes(db)
+    assert db.ledger.count_documents({"workspace": "seed"}) == db.ledger.count_documents({}) > 0
+    assert "duplicate_key_1" not in db.ledger.index_information()
