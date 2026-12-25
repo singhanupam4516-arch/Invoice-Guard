@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { api, setAccessCode } from "./api.js";
+import { api, setAccessCode, startFresh } from "./api.js";
 import Detail from "./Detail.jsx";
 import Queue from "./Queue.jsx";
 import Start from "./Start.jsx";
@@ -11,6 +11,7 @@ export default function App() {
   const [invoices, setInvoices] = useState([]);
   const [health, setHealth] = useState(null);
   const [error, setError] = useState("");
+  const [slow, setSlow] = useState(false);
 
   const refresh = useCallback(
     () => api.invoices().then((list) => { setInvoices(list); setError(""); }).catch((e) => setError(e.message)), []);
@@ -18,9 +19,16 @@ export default function App() {
   useEffect(() => {
     const onHash = () => setSelected(readHash());
     window.addEventListener("hashchange", onHash);
-    api.health().then(setHealth).catch(() => {});
-    refresh();
     return () => window.removeEventListener("hashchange", onHash);
+  }, []);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setSlow(true), 2500);
+    api.wake()
+      .then((h) => { setHealth(h); refresh(); })
+      .catch((e) => setError(e.message))
+      .finally(() => { clearTimeout(timer); setSlow(false); });
+    return () => clearTimeout(timer);
   }, [refresh]);
 
   const busy = invoices.some((i) => i.status === "processing");
@@ -32,6 +40,7 @@ export default function App() {
 
   const open = (id) => { window.location.hash = id ? `/invoice/${id}` : "/"; };
   const started = ({ id }) => { refresh(); open(id); };
+  const clear = () => { startFresh(); setInvoices([]); refresh(); };
 
   return (
     <div className={selected ? "app has-selection" : "app"}>
@@ -51,9 +60,16 @@ export default function App() {
       <div className="columns">
         <Queue invoices={invoices} selected={selected} onOpen={open} />
         <main>
+          {slow && (
+            <div className="waking" role="status">
+              <h2>Waking up the server</h2>
+              <p>It sleeps when nobody is using it. This usually takes about a minute, and the page continues by itself.</p>
+              <div className="waking-bar" aria-hidden="true" />
+            </div>
+          )}
           {selected
-            ? <Detail key={selected} id={selected} onChange={refresh} />
-            : <Start onStarted={started} />}
+            ? health && <Detail key={selected} id={selected} onChange={refresh} />
+            : <Start ready={Boolean(health)} hasInvoices={invoices.length > 0} onStarted={started} onClear={clear} />}
         </main>
       </div>
     </div>
