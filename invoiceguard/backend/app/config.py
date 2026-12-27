@@ -10,7 +10,7 @@ load_dotenv(BACKEND_DIR / ".env")
 DATA_DIR = BACKEND_DIR / "data"
 
 # "memory://" needs no database but forgets everything on restart.
-MONGODB_URI = os.getenv("MONGODB_URI", "memory://")
+MONGODB_URI = os.getenv("MONGODB_URI", "").strip()
 MONGODB_DB = os.getenv("MONGODB_DB", "invoiceguard")
 
 # demo | groq | ollama | openai | anthropic | gemini | huggingface
