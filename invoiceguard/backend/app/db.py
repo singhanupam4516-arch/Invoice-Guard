@@ -13,6 +13,9 @@ def get_client():
     if config.MONGODB_URI.startswith("memory://"):
         import mongomock
         return mongomock.MongoClient()
+    if not config.MONGODB_URI.startswith(("mongodb://", "mongodb+srv://")):
+        # Never print the value: it contains the password.
+        raise RuntimeError("MONGODB_URI must start with mongodb:// or mongodb+srv://. Paste only the connection string, without MONGODB_URI= in front.")
     return MongoClient(config.MONGODB_URI, serverSelectionTimeoutMS=8000, appname="invoiceguard")
 
 

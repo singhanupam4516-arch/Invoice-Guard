@@ -69,7 +69,7 @@ export default function App() {
           )}
           {selected
             ? health && <Detail key={selected} id={selected} onChange={refresh} />
-            : <Start ready={Boolean(health)} hasInvoices={invoices.length > 0} onStarted={started} onClear={clear} />}
+            : <Start ready={Boolean(health)} demo={health?.provider === "demo"} hasInvoices={invoices.length > 0} onStarted={started} onClear={clear} />}
         </main>
       </div>
     </div>

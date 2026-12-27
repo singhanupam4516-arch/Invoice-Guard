@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "./api.js";
 
-export default function Start({ ready, hasInvoices, onStarted, onClear }) {
+export default function Start({ ready, demo, hasInvoices, onStarted, onClear }) {
   const [samples, setSamples] = useState([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -30,7 +30,7 @@ export default function Start({ ready, hasInvoices, onStarted, onClear }) {
       <input ref={input} type="file" accept="application/pdf" hidden
         onChange={(e) => { const file = e.target.files[0]; e.target.value = ""; if (file) run(() => api.upload(file)); }} />
       <button className="primary" disabled={busy || !ready} onClick={() => input.current.click()}>Choose a PDF invoice</button>
-      <span className="muted beside">Up to 2 MB and 5 pages. The PDF needs selectable text.</span>
+      <span className="muted beside">{demo ? "Demo mode reads only the sample invoices, because no AI model is connected." : "Up to 2 MB and 5 pages. The PDF needs selectable text."}</span>
       {error && <p className="notice" role="alert">{error}</p>}
 
       <h2>Or run a sample</h2>
