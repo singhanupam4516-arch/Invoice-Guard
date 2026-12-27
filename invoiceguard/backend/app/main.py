@@ -39,6 +39,8 @@ async def lifespan(app: FastAPI):
     tools = build_tools(db)
     app.state.db = db
     app.state.runner = Runner(db, build_graph(db, get_brain(tools), get_checkpointer(), tools))
+    if config.LLM_PROVIDER == "demo":
+        logging.warning("Demo mode: no AI model is used. Set LLM_PROVIDER, for example to groq, to use one.")
     app.state.runner.recover()
     yield
     app.state.runner.pool.shutdown(wait=False, cancel_futures=True)
